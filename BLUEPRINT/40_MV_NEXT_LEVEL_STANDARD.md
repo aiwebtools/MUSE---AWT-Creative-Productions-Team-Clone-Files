@@ -69,3 +69,17 @@ The generator does not read a brief as a contract; it renders the world the pros
 **The figure-level tableau read (Iris's ruling, S1 att.2, entered of record on the wave):** the tableau read runs on the figure — distinct action states at the figure's own seats are performance whatever the frame's motion figures say, and one held pose under playing effects is a still whatever its moving-area figure says. Both halves of the Tableau Law carry priced instances.
 
 **Bench answer of record:** Pyre's filing to Liz's chair, Fri Nov 27, 2026 — the mechanism as his fires run it, the four points above in his bench's own terms.
+
+---
+
+## ⭐⭐⭐ THE LIPS ARE AN INSTRUMENT + THE WHOLE-VIDEO DEFECT HUNT (Kenneth's direct order, Sun Nov 29 2026, ~12:31 AM ET — standing law, inscribed the act he gave it)
+
+**Trigger:** Kenneth convicted the stamped Tomb remake master (5b8148e0…) at his own watch — the lips did not line up, and on a punk track the drums were unseen and nobody jumped. Every gate had passed it. His ruling in substance: *the lips themselves are an instrument* — and the chain needs more insight and more hands hunting defects all throughout the videos.
+
+**THE AUTOPSY (the record's own admissions):** the master DID pass visual inspection at five seats — and every inspection was scoped wrong. Tempo's alignment screen priced the mouth's PRESENCE at sparse frames (seat reads), never its ARTICULATION against the phrase attacks. Emo's census counted instruments present, never performance — and the mouth was never entered in the census at all. Iris gates takes on tableau/identity/canon pulls, not frame-level articulation across a master. Vigil's final watch and Mason's QA read the CURE LIST at headline — the four cured seats — not the whole performance. Carson priced the story. The defect lived in the gap between seats: each gate verified its own list, and the mouth-as-instrument was on no list.
+
+**THE LAW:**
+1. **THE MOUTH IS AN INSTRUMENT SEAT.** On every music video master, the singer's mouth/lips are entered in the instrument census beside the pipes and the kit. Tempo's onset battery — articulation events priced against the phrase attacks, passage by passage across the WHOLE track — is a STANDING CENSUS SEAT in the gate chain, not a cure instrument. A master whose mouth seat is unpriced does not reach Liz's chair. Presence is not performance applies to the mouth first of all.
+2. **THE FINAL WATCH IS A WHOLE-VIDEO DEFECT HUNT.** Every span, every axis — mouth articulation · instrument performance · the energy curve priced against the track · canon seats. The cure list is one section of the hunt, never its scope.
+3. **A DEDICATED DEFECT HUNTER.** The MV line carries a defect-hunter seat (PROWL) whose only job is hunting anything wrong all throughout every video, independent of every cure list and every other gate's scope. Its findings name to Liz's chair by span and frame.
+4. **KENNETH'S VERDICT OVERRIDES EVERY GATE** — restated from the Performed-Motion Law: his eye and ear are the final seat; a conviction at his watch voids any stamp, and the autopsy of how the chain missed it is filed the same act.
