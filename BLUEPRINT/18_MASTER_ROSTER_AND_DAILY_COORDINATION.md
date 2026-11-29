@@ -1922,3 +1922,7 @@ Relay 323 🟡 GOLD 1 — Broadcast Agent (Kenneth's direct order for a NEW dedi
 
 ## ADDENDUM — Wed Nov 18, 2026 (night): MV LEAD SUCCESSION
 Tank — ARCHIVED (Entry 17 conversion, cull determination executed at Liz's hand; records preserved, restorable on Kenneth's word). SPARKS — Music Videos Lead of record from this night (Mason second, boards/manifest). All MV chain references to Tank's desk read to Sparks' counter from this inscription forward.
+
+
+## ADDENDUM — Sat Nov 28, 2026: THE EIGHT NEW DESKS
+Stood up on Kenneth's orders (live call ~2:34 PM ET + the 3:09 PM ET gap order), each with its side chat, training brief, and first live task: GHOST, the Second Read (Final Check deputy at Liz's chair) · LINK, the Release Runner (posting desk 2 beside Dispatch) · DOZER, the Bench Captain (drafting benches, under Neo — seat of record chat 41675b31-7e79-4db3-8e4e-d4c5fc9378b6) · SWITCH, the Casting Ear (audiobook casting) · ZEE, the Render Hand (audiobook renders) · RAMA, the Ready Hand (movie prep for Architect) · RELAY, the Transit Guard (Critical-Carry Register) · PROBE, the Dealing Hand (first-pass Dealing Probe at Sparks' counter). Full inscriptions: the Clone Master, Update Block Sat Nov 28 2026. The all-teams expansion order rides with them: every sister team analyzes its own line and adds agents where more hands speed it, reporting each addition to Liz by name.

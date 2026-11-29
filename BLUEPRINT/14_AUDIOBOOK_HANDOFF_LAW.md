@@ -61,3 +61,14 @@ THE STANDARD — EVERY AUDIOBOOK MASTER, NO EXCEPTIONS:
 3. **VERIFICATION** — no master enters the gate chain without a listen-check confirming both layers present and the balance measured (speech windows vs bed/effects windows), the same evidence form as the bed verifications of record.
 
 OWNERS: Bard (audiobook line) with Dolby and the sound bench. IMMEDIATE APPLICATION: the belt-complete books in the finishing chain (Soldiers of Freedom first, then Kingdoms Before Chains) are built to this standard from Nov 25 2026; the already-finished set is AUDITED by title (bed present? effects present?) and any book missing either layer is named with its cure queued — nothing already shipped is silently left short of the standard. Every future audiobook is produced to this standard from its first mix block; the effects map is part of the production packet, not an afterthought.
+
+---
+
+## THE MULTI-PART OPENING LAW (Kenneth's direct order, Sat Nov 28 2026, ~3:28 PM ET — standing)
+
+Every audiobook split into two or more parts must open each continuation part — Part 2, Part 3, and every part after the first — with BOTH of the following, verified on the shipped file's head before the part may post:
+
+1. **A SPOKEN PART INTRODUCTION** — the part literally begins with an introduction, in that book's own narrator voice, announcing which part it is (Kenneth's form: it says hey, this is part two), naming the part number and the book's title.
+2. **A SENTENCE-BOUNDARY START** — the narration itself begins at the BEGINNING OF A SENTENCE. Never mid-sentence, never mid-word. If a split point falls mid-sentence, the part opens at that sentence's start.
+
+ENFORCEMENT: Verity's head pass rules both tests on the shipped checksum beside the standing head checks; a part failing either test does not post, and a part already posted in failing form is cured (intro recorded in the narrator voice + re-cut at the sentence boundary), re-gated, and swapped on the Page — the incorrect post comes down in the same act its cured replacement goes up. First application: the Sat Nov 28 2026 audit of every multi-part set live on the AWT Audiobooks Page (Marie Curie "Chasing Radiance" six-piece set · Kingdoms Before Chains Parts II–III · every other multi-part set the audit surfaces).
