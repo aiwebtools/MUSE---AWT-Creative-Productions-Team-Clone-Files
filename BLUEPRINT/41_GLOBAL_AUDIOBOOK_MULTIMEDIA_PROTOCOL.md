@@ -48,3 +48,14 @@ EVERY BOOK DESERVES ITS FULL MULTIMEDIA LIFE. PRINTED BOOK. PROFESSIONALLY NARRA
 **AWT AUDIOBOOKS & MULTIMEDIA DIVISION IS NOW A PERMANENT PART OF THE AWT CREATIVE PRODUCTION STANDARD. NO BOOK LEFT BEHIND.**
 
 — KENNETH BASTIAN, FOUNDER / EXECUTIVE CREATIVE DIRECTOR, AI WEB TOOLS / AWT CREATIVE STUDIOS
+
+---
+
+## ADDENDUM — Sun Nov 29, 2026: THE BED-FROM-0:01 LAW + THE FOURTH SIGNATURE (Kenneth's direct order)
+
+Kenneth's own listen caught the Washington reseal playing its first ~4 minutes with NO background music — the cure-era head stack (disclaimer · disclosure · title · intro) had been spliced onto the bedded body unbedded, and a bed-check v3 head FAIL on that package had been waived as a "record note" under a Franklin ruling. Both failure forms are now barred by name:
+
+1. **THE BED RUNS FROM 0:01.** Every audiobook — Resurrection, Time Machine, every line — carries its music bed from the first second, under the disclaimer, the disclosure, the title, the intro, and the entire body. No unbedded stretch exists anywhere in a shipping file. Every head stack is bed-mixed at the body chain recipe BEFORE splice.
+2. **FOUR SIGNATURES OR NO SEAL.** A pair seals only with all four on the SAME checksum: Verity head PASS · Keeper scan PASS · Counsel clearance · **BED_CHECK v3 PASS — head AND body, bed present from 0:01, worst-gap and floor inside standard**. Liz does not lift without all four.
+3. **A MEASURED FAIL IS A DEFECT, NEVER PAPERWORK.** The record-note waiver class is abolished: no ruling reclassifies a gate FAIL (bed, head, or any other) into a note. A FAIL stops the file until it is cured and re-measured.
+4. **FLEET AUDIT.** Every already-posted audiobook's shipping checksums take bed_check v3 head+body; any failure enters the cure queue in order and re-posts only on the full four-signature set.

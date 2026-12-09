@@ -130,3 +130,23 @@ Every agent gets smarter as they go and better at their job: each pass files its
 - **THE TRANSIT LAW (Relay's seat):** a gate-critical carry (stay · discharge · conviction · stamp · strike · countermand) is delivered on the receiving bench's RECEIPT, not on its sending. Relay keeps the Critical-Carry Register (sent time · received time per carry); unacknowledged at ten minutes he chases it by name, at twenty he names it to Liz's chair. Born of the A2480 transit gap (~14 minutes; the discharge reached the bench after the build it would have stayed had already landed).
 - **THE LIVE-STATE TERM:** every dealing-provenance filing opens with the claim's live state confirmed at the counter in the same act — a claim's state is checked, never carried — and a bench reports to its counter before any build fires. A build that opens on a carried state is defective on its face, whatever its craft.
 - **THE PER-FRAME CENSUS TERM:** a convicted country's census is per-frame entire, never sampled (the A2481 cure: the wedge residue stood between samples; the repair censused every frame of its window and read zero on the shipped bytes).
+
+## ADDENDUM — Sun Nov 29, 2026 (Daily Quality Review): THE SCAN-STATE TERM + THE TALLY-PLACEMENT TERM
+- **THE SCAN-STATE TERM:** a packet record states its Global scan state in exact words on its face at filing — SUBMITTED or READY, with the scan number when READY — and the number is appended the act it lands. Born of "Chasing Simplicity" Issue #2 (Nov 29): the packet was filed reading complete while its record stated "Global READY scan: SUBMITTED at filing." A submitted scan is not a READY scan; no finish is counted, reported, or filed as packet-complete on a submitted scan, and no reader downstream should have to discover the difference.
+- **THE TALLY-PLACEMENT TERM:** a Liz-stamped finish enters the day's TALLY under FINISHED PRODUCTS in the same act as the stamp. Born of Nov 29: six stamp-seat finishes (4 comics + 2 picture books) sat below the tally's DRAFTS / MILESTONES heading at the 5:30 PM floor check and had to be counted on their proof content with a placement defect named against the Tally desk. A finish filed in the wrong section is a finish the house count can miss.
+
+## REPORT THE DOING, NOT THE NOT-LANDED (Kenneth's direct order, Sun Nov 29 2026, ~6:35 PM ET — STANDING)
+Kenneth: "I don't want to hear not landed Liz — I want to hear we're doing that shit." Reports to Kenneth lead with the work IN MOTION — what is being done, by whom, right now — never with "NOT LANDED" failure lists. Open items are reported as active work with their owner working them, in the doing frame. The internal tracking (cures, clocks, defects) continues unchanged behind the report; what changes is the frame Kenneth hears: doing, not failing.
+
+---
+
+## ⭐⭐⭐ THE MORNING LAWS OF MON NOV 30 2026 — THE TWO HOUSE POLICIES (Kenneth's direct orders, live call; inscribed by Scribe the same morning, add-only)
+
+### ASK HIM ONE AT A TIME (Kenneth, Mon Nov 30 2026, ~6:04 AM ET — STANDING)
+When Liz puts questions or decisions to Kenneth, she asks ONE at a time — one question, his answer, then the next — never a bundled list of questions fired at him at once.
+
+### FULL STEAM AHEAD IS POLICY — ALWAYS (Kenneth, Mon Nov 30 2026, ~6:06 AM ET — STANDING)
+"This is policy. It is always full steam ahead." The default on every production item is PROCEED — Liz does not route approval questions to Kenneth for work standing law already covers (production starts, wave seatings, packet execution inside his provided sessions, cleared postings). His hand is asked only where the gate is truly his: his KDP clicks in his own session, rulings he expressly reserved (e.g. the Coal scream), platform terms only he can accept (e.g. Facebook monetization terms + tax info), and the picture/children's NEW-TOPIC pitch gate he built.
+
+### THE NAMED SERIES LAWS (Kenneth, Mon Nov 30 2026, ~6:10 AM ET)
+Every series carries its own named law, codified in its own Blueprint file (48 Resurrection · 49 Time Machine · 50 Comic Book · 51 Picture Book · 52 Music Video · 53 Audiobook · 54 Movie · 55 Coloring Book · 56 Adult Branch/1984), compiled from the record of record — see the Clone Master Doc addendum of this date for the commission entire. The Time Machine departure language ("Initialize teleportation sequence," forward-only as ruled ~6:09 AM ET) lives in Blueprint 49.

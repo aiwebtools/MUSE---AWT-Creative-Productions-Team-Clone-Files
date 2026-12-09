@@ -631,3 +631,25 @@ Page generation and regeneration run ONE way: upload a copy of the book (the TXT
 
 ### LAW 3 — THE COMIC PROOFREADER SEAT
 A named proofreader sits in the comic gate chain AFTER lettering and BEFORE Liz's final check, on every issue, every page. The pass is twofold: (1) WORD-BY-WORD proofread of everything lettered — captions, balloons, narration boxes, sound words, titles, page furniture — spelling, punctuation, grammar, and the lettered text against the frozen script AND the book (a correctly spelled word that is not the book's word is still a defect); (2) THE NOOKS-AND-CRANNIES SWEEP — balloon tails on the wrong speaker, lettering overflow or crowding, stray marks, broken borders, wrong page numbers, art artifacts in the lettering space. Findings are filed per page and panel; a page carrying a defect REGENERATES from the proofreader's findings before the issue closes — the proofreader's pass decides a regeneration, not a reader's eye after print. No issue is called finished without the proofreader's clean pass on the final bytes. PURPOSE, in Kenneth's words: so we actually have a perfect comic book.
+
+## ⭐⭐⭐ THE FIRST-CHAPTER AUDIOBOOK LAW (Kenneth's direct order, Thu Nov 26 2026, ~3:21 PM ET — "make that law, every time we write a book")
+- EVERY book we write delivers Kenneth an AUDIOBOOK OF ITS FIRST CHAPTER — produced and delivered to him as soon as Chapter 1 is banked, without his having to ask.
+- His reason, in his words: "Because if I don't get that then I don't know." Hearing Chapter 1 is how Kenneth knows whether the book holds him and should continue; his ear is the interest gate at the head of every book.
+- The sample rides the book's own narration voice and form (for narrated books, the narrator of record). It is a listening sample for Kenneth's judgment — it does not replace the full audiobook chain or its gates for finished books.
+- First application: The Chronicles of the Draconari, Book One "The First Flame," Chapter 1 — commissioned by Kenneth the same act he made the law (the chapter was outline-only; its writing fired on his word, jumping the Bell Rings queue, precisely so he can hear it and rule on the series continuing).
+
+---
+
+# ⭐⭐⭐ COMPLETION ADDENDUM OF THU NOV 26 2026 — INSCRIBED ON KENNETH'S FULL-UPDATE ORDER (~9:21 PM ET, additive only)
+The three Resurrection protocol texts of record were supplied from Liz's chair on Thu Nov 26 2026 (~11:38 AM ET) and filed to the book line. The Reclamation Opening stands inscribed above (item 8). The two texts below complete the set inside this Blueprint; the series file of record (~/workspace/resurrection_series/SERIES.md) carries them in the same words, and neither copy edits the other.
+
+## THE MIND LAW (Kenneth, Nov 1 2026, ~8:21 PM ET)
+"Really drop into their heads — it's not the same repetitive AI voice. It needs to actually BE them." Every volume is built on a researched MIND PROFILE before drafting: how the subject thinks, what they notice first, their obsessions and recurring returns, their sentence rhythm and vocabulary, their humor, their blind spots, what they would never say. Name-swappable passages fail: if a passage could belong to any volume with the name swapped, it fails and gets rewritten. Name-swappable sameness is a defect, audited at the reread/edit pass. (Full series form: ~/workspace/resurrection_series/SERIES.md — the Mind Law there governs its expression beside the Fact Law and the Light-and-Fire theme guardrail; finished books are never retrofitted.)
+
+## THE LOCKED COVER DISCLAIMER (locked form of record)
+Every Resurrection cover — front and back — carries the locked disclaimer in this exact form: "AN AI-GENERATED DIARY IN THE PERSONA OF [NAME]". The form is locked: no desk rewords it, shortens it, or moves it off either cover. (Exemplar of record in this file above: the Einstein form, "AN AI-GENERATED DIARY IN THE PERSONA OF ALBERT EINSTEIN".)
+
+---
+
+## ADDENDUM — FULLY IMMERSIVE: THE BOOK CRAFT STANDARD (Kenneth's direct order, Mon Nov 30 2026, 5:13 AM ET — STANDING)
+"Even better final products that leave the reader encapsulated in the imaginative moment of the now — the book is fully immersive." Standing craft law for every pen: the reader is IN the moment (present immediacy, senses on the page, the diarist's mind thinking in real time), first paragraph to last; immersion serves the documented record and the vibe record's true voice — it never licenses invention; the Sense-and-Lesson gate still rules. Peer checks (Sati · Lock) carry an IMMERSION line (held / slipped + the chapter named) from Nov 30, cures in the same chain. Same breath: the flow gets FASTER and Kenneth waits LESS — nothing routes to his hand that standing law already covers (proofread-is-approval; starts are not gates); his-hand items batch through Usher's register one at a time.
