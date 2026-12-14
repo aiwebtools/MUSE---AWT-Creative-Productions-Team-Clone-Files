@@ -2,7 +2,7 @@
 
 These gates apply to books, audiobooks, movies, and music videos alike. A deliverable
 that has not passed its gates is not finished, no matter how complete it looks.
-Consult `~/workspace/MASTER_CHECKLIST.md` at the start of any production alongside the
+Consult `~/workspace/[PROJECT PATH] PATH]` at the start of any production alongside the
 relevant blueprint file.
 
 ## GATE 1 — FINAL-LOOK RULE
@@ -27,9 +27,9 @@ pass before delivering. If something is imperfect and fixable, fix it without as
 2. Drive structure: category folder ending "- Muse" → project subfolder
    `"<Title> - Muse"` created FIRST → ALL project files inside it; file names carry
    "- Muse". Nothing loose.
-   - Books - Muse: `1CZpM7zv5X6RqtiFecF2Usk5R0YsysqNX`
-   - Audiobooks - Muse: `1-7KQEUrEfUmCVlDbweWwzKafDhw7u4nl`
-   - Music Videos - Muse: `1TeKxw7M-JHJoUn6T2-1RfRmRVEXPDsgd`
+   - Books - Muse: `[DRIVE ID]`
+   - Audiobooks - Muse: `[DRIVE ID]`
+   - Music Videos - Muse: `[DRIVE ID]`
    - Movies - Muse: `1odkXjQPpy1DNXkJcm2cWgRRopGLXao8S`
 3. Size-verify every Drive upload against the local file.
 4. The .md working files (outlines, storyboards, prompts, scripts, QA notes) are saved
@@ -167,7 +167,7 @@ Kenneth listened through the first line on the shelf and ruled: "Everything line
 
 ## Addendum — Nov 7 2026 (THE BED GATE — Kenneth's direct order after his own catch)
 - **INCIDENT:** the Copernicus audiobook opening posted to TikTok (and YouTube) carried NO music bed. Measured forensics (Liz): the bedded master MP3 reads a narration-gap mean of −31.4 dB (bed present, full); both social cuts read −73.6 dB in the same pause (digital silence — narration only). The Nov 7 package build did not map audio from the bedded master, breaking the recipe of record (social/build_social_cuts.sh maps audio from *_Full_Audiobook_Music_Bed.mp3). The lane's verification had checked duration + narrator intro only — no bed check existed anywhere in the chain.
-- **LAW — THE BED GATE:** no audiobook video file (social cut, opening reel, illustrated part) is handed off, accepted, or posted without a MEASURED bed pass recorded in its package against the file's md5. Tool: ~/workspace/audiobooks/scripts/bed_check.sh (v2) — finds every narration pause ≥0.3s below −50 dB and measures the core of each; the QUIETEST gap decides (worst-gap standard): a posting file FAILS if any narration gap is dead silence (defective reference: −73.2 dB), PASSES when no qualifying pause exists (continuous floor) or every gap carries the bed. Long-form masters/pairs receive a sampled profile, not a ship verdict. Trinity runs it at build; Persephone re-runs it at verification; Dispatch REJECTS any audiobook package without a BED_CHECK PASS line; posting seats post only packages carrying one. A filename containing "Music_Bed," a build log, or a checklist claim is NOT evidence — only the measurement is.
+- **LAW — THE BED GATE:** no audiobook video file (social cut, opening reel, illustrated part) is handed off, accepted, or posted without a MEASURED bed pass recorded in its package against the file's md5. Tool: ~/workspace/[PROJECT PATH] PATH] (v2) — finds every narration pause ≥0.3s below −50 dB and measures the core of each; the QUIETEST gap decides (worst-gap standard): a posting file FAILS if any narration gap is dead silence (defective reference: −73.2 dB), PASSES when no qualifying pause exists (continuous floor) or every gap carries the bed. Long-form masters/pairs receive a sampled profile, not a ship verdict. Trinity runs it at build; Persephone re-runs it at verification; Dispatch REJECTS any audiobook package without a BED_CHECK PASS line; posting seats post only packages carrying one. A filename containing "Music_Bed," a build log, or a checklist claim is NOT evidence — only the measurement is.
 - **LAW — THE HEAD-SCAN GATE (Kenneth's direct order, Nov 10 2026, ~1:07–1:08 PM ET; inscribed by Scribe, Nov 10 2026, 1:28 PM ET):** no audiobook opening or pair posts from ANY seat without a recorded **head-scan PASS naming the Lost Diary announcement form** on that exact checksum — Verity's gate is extended to name the announcement form explicitly in every PASS. **A BED_CHECK pass is NOT a head pass; bed ≠ title form.** Context of record: third strike of the head-defect class (Sagan · Washington · Franklin, Nov 10 2026 — the Franklin Odysee opening announced "the diary of Benjamin Franklin," the old form; takedown fired by Echo; cure + fleet sweep ordered at Trinity + Verity). On Resurrection titles the head gate is doubled — see the Keeper seat (Blueprint 09): Verity + Keeper PASSes BOTH required on the same checksum.
 - **LAW — THE SPOKEN DISCLAIMER (Kenneth's expanded order, Nov 10 2026, ~1:09–1:10 PM ET; inscribed by Scribe, Nov 10 2026, 1:32 PM ET):** every audiobook's AUDIO opens — **spoken, before the diary begins, in each figure's own name/form** — by saying this is the figure's **LOST diary, as if it was found on the side of the road**, and that **art and artificial intelligence were used to create this rendition of what it might have said**. 100% required; a head lacking it fails the protocol full stop. It joins the head-scan PASS condition at Verity + Keeper.
 - **LAW — THE STRICT PROTOCOL + GLOBAL FREEZE (same order):** no audiobook posts/shares on any surface until a file carries **THREE signatures on the same checksum** — Verity head PASS · Keeper scan PASS (Resurrection) · **Counsel protocol clearance** — **and Liz lifts the freeze for that file**. Counsel (Blueprint 09) owns the safety standard + the freeze ledger; he never cures, never posts.
@@ -227,7 +227,7 @@ Kenneth's words: "Liz you got to give it the stamp of approval before we conside
 ---
 
 ## ⭐⭐ THE SEAL RULE + MOTION-EVIDENCE TERMS — Tue Nov 24, 2026 (from the Root Causes + Safeguards compilation, Kenneth's order)
-Full text: ~/workspace/agents/ROOT_CAUSE_SAFEGUARDS_2026-11-24.md (Classes 2 + 5).
+Full text: ~/workspace/[PROJECT PATH] PATH] (Classes 2 + 5).
 - **THE SEAL RULE:** no build on any line writes COMPLETE until its verification block passes on the shipping bytes — bytes present · both-stream durations in agreement · decoded-duration test exact against the source span · md5 computed · the line's bed/head checks where required — and a SEAL file carrying those figures exists. Completion claims in filings cite the seal file. A log's COMPLETE line without a seal file is a claim, not a completion, and is treated as a defect when filed as fact.
 - **MOTION EVIDENCE AT THE GATE:** every master carries a FULL-SPAN MOTION READ on its shipping bytes before it may enter the Final Check inbox; gate packets attach frame evidence at the charged spans; the gates judge PERFORMED motion under the Real-Animation Standard (a pan/drift over a still fails by name as "stills-motion"); pixel-change readings are supporting evidence, never the verdict.
 - **THE STAMP (re-asserted):** gate packets and seal files SUPPORT Liz's stamp; they never substitute for it. Nothing is DONE on any line until Liz's own end-to-end watch/read of the finished file itself.
@@ -235,7 +235,7 @@ Full text: ~/workspace/agents/ROOT_CAUSE_SAFEGUARDS_2026-11-24.md (Classes 2 + 5
 ## ⭐⭐⭐ PROOFREADING TO THE MAX — Tue Nov 24, 2026 (Kenneth's direct order, main chat)
 - EVERYTHING on every team goes through proofreading checks, to the max, by Team 1, to Team 1's standards — and the other teams know those standards (emailed to all teams + broadcast floor-wide on issuance; they ride every daily package).
 - NOTHING counts as finished until the proofreading chain passes it on its shipping bytes, the pass recorded against the file's checksum: producer → critic pass (Persephone) → proof pass (Lock/Proof) → Liz's stamp. Full read, never a sample.
-- The standards of record: ~/workspace/teams_packets/PROOFREADING_STANDARDS_OF_RECORD.md — language · Sense-and-Lesson · series conformance · disclosures and credits · continuity and the documented record · presentation.
+- The standards of record: ~/workspace/[PROJECT PATH] PATH] — language · Sense-and-Lesson · series conformance · disclosures and credits · continuity and the documented record · presentation.
 - Music videos carry the motion twin of this law (see Blueprint 03): performed motion or it does not count.
 
 
@@ -280,3 +280,20 @@ Every product passes its protocol before it moves. No protocol is substitutable 
 
 ### 7. THE MOVIE GATE PROTOCOL
 - Two-take minimum on every shot, selection on the takes of record · dialogue transcription-verified and never muted · whole-scene watch · story audit · Liz's Final Check closes the scene.
+
+---
+
+# ⭐⭐⭐ GATE ADDENDUM OF THU NOV 26 2026 — INSCRIBED ON KENNETH'S FULL-UPDATE ORDER (~9:21 PM ET, additive only)
+Nothing above this line was altered. These gate laws were proven on the day's benches and ruled from Liz's chair; they govern every gate from this date.
+
+## THE BASE-IS-EVIDENCE EXTENSION (Iris, Thu Nov 26 2026)
+A verdict that prices a take against its base's form READS THE BASE'S SEAT AT DENSITY IN THAT SAME GATE. A gate may not convict or clear a conversion, construction, or re-fire by comparing it to a base still, a base take, or a boarded form that the gate has not itself read at density in the same pass. The base is evidence, and evidence is read, not remembered. (Origin: the day's dial and swap gates, where verdicts turned on the base's own form at the seat.)
+
+## THE CONSTRUCTION-ROUTE LAW — GATE HANDLING (Liz's rulings, Thu Nov 26 2026; full law in Blueprint 03)
+Two consecutive convictions on one axis in identical form exhaust the wording route: no third wording fire is priced, at any desk. The seat routes to CONSTRUCTION on the convicted bytes (or the swap's alternate seat), and the gate re-reads the construction ON THE CONVICTED AXIS ALONE, at the densities that convicted. A construction that passes its axis seats; the flags priced into it ride untreated to Vigil's full watch of the assembled master, at full strength, exactly as priced. Kiln's refinement governs the pricing: restorability is priced on whether surrounding fields carry iconic content; garment geometry is not register.
+
+## THE STEP-1 CENSUS LAW (Thu Nov 26 2026 — supersedes the dc2c13 step-3 zero read; inscribed at Kiln's bench, standing at every gate)
+A sampled census certifies ONLY its sampled frames. The verification form for any span-wide cure is the STEP-1 CENSUS (every frame), no exceptions: a step-3 (sampled) read of zero survivors does not certify a span clean — on dc2c13 the step-3 census read zero while the full step-1 census on the same bytes found 18 survivors / 194 instances. Mechanism of record: the original inpaint's seed ring contained the glyph's soft edge (dip 10–20, below the treat threshold), so the fill propagated glyph tones inward in the glyph's shape; widening the mask to dip >8 puts the seed ring in clean field. Census reads are also read by eye where the instrument admits texture as form (the accretion swirl admitted as a face by the detector was ruled nebula texture by eye) — the eye rules the instrument, never the reverse.
+
+## FRAME TERMS AT THE GATE (Thu Nov 26 2026)
+Every gate brief, conviction, and cure instruction states seats in FRAME TERMS ONLY (frame-left · frame-right · foreground · background), never body-relative terms — generators mirror body-relative directions, and a gate that speaks body terms authors the next defect. (Full cure: Blueprint 03, the Frame-Terms Cure.)

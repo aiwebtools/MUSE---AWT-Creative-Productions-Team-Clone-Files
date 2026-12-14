@@ -1,6 +1,6 @@
 # 24 — Sender.net Campaign Procedure (Branford River Spa)
 
-Kenneth's direct orders, Wed Nov 18, 2026: the Branford River Spa email line runs as a systematic procedure — everybody organized, everybody knowing what to do, how we do it, and how we communicate. This file is that procedure. The lane's records of record are ~/workspace/branford-river-spa-social/SENDER_TEAM.md (roster + standing terms), BFCM_RUN_BOARD.md (the run), and SENDER_CAMPAIGNS_DRAFTS_2026-11-18.md (the copy).
+Kenneth's direct orders, Wed Nov 18, 2026: the Branford River Spa email line runs as a systematic procedure — everybody organized, everybody knowing what to do, how we do it, and how we communicate. This file is that procedure. The lane's records of record are ~/workspace/[PROJECT PATH] PATH] (roster + standing terms), BFCM_RUN_BOARD.md (the run), and SENDER_CAMPAIGNS_DRAFTS_2026-11-18.md (the copy).
 
 ## THE TEAM
 
@@ -59,7 +59,7 @@ A campaign that fails any part goes back to build. It does not advance on one pe
 
 ## STEP 4 — THE PROOF GATE (Kenneth's approval law)
 
-- A **test email of every finished campaign goes to Kenneth's personal email — kgmasterbic@gmail.com — BEFORE any send**, so he can look at it himself and confirm the team is on track.
+- A **test email of every finished campaign goes to Kenneth's personal email — [OWNER PERSONAL EMAIL] — BEFORE any send**, so he can look at it himself and confirm the team is on track.
 - **NOTHING sends to the list without Kenneth's approval of that individual email.** One approval covers one email. There is no blanket approval.
 - The first campaign sends the moment its proof is approved — campaigns start **today**, the day the first proof clears, not on a later calendar date.
 
@@ -67,9 +67,9 @@ A campaign that fails any part goes back to build. It does not advance on one pe
 
 No list send happens on an assumed plan. Before the first send of any run, Angelica confirms in the account that the plan is **paid and active** with a subscriber cap that covers the list, and files the confirmed state (plan name · cap · list size) to Liz.
 
-**State of record at this file's writing (Nov 18, 2026, verified read-only 4:06–4:09 PM ET):** the account (Branford River Resort and Spa LLC) was signed in, but the plan still read **FREE — Free Forever**, and the ~$109 enrollment stood as an invoice dated Nov 18, 3:18:34 PM with status **"Waiting for payment"** — the enrollment had NOT completed. Subscribers stood 9,846 / 2,500 — over the free cap. Kenneth's hand completes that payment; until the plan reads paid/active, the run builds, tests, and proofs — and does not send.
+**State of record at this file's writing (Nov 18, 2026, verified read-only 4:06–4:09 PM ET):** the account (Branford River Resort and Spa LLC) was signed in, but the plan still read **FREE — Free Forever**, and the ~[AMOUNT] enrollment stood as an invoice dated Nov 18, 3:18:34 PM with status **"[PAYMENT STATUS]"** — the enrollment had NOT completed. Subscribers stood [SUBSCRIBER COUNT] / 2,500 — over the free cap. Kenneth's hand completes that payment; until the plan reads paid/active, the run builds, tests, and proofs — and does not send.
 
-Login state of record (Nov 18): the account's Users page lists exactly ONE user (the admin, branfordspa@outlook.com); Angelica works through the session Kenneth opened. Per-seat logins for the other seats need Kenneth's hand — named plainly wherever it blocks a step.
+Login state of record (Nov 18): the account's Users page lists exactly ONE user (the admin, [SPA BUSINESS EMAIL]); Angelica works through the session Kenneth opened. Per-seat logins for the other seats need Kenneth's hand — named plainly wherever it blocks a step.
 
 ## STEP 6 — SCHEDULING
 

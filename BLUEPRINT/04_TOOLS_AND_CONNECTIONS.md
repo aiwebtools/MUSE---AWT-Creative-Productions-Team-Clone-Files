@@ -19,9 +19,9 @@ Verify a connection is healthy before promising work that depends on it.
 - Delete (works; use rarely — Drive organizing law: never delete duplicates):
   `drive files delete --params '{"fileId":"..."}'`
 - Category folder IDs ("- Muse" folders):
-  - Books - Muse: `1CZpM7zv5X6RqtiFecF2Usk5R0YsysqNX`
-  - Audiobooks - Muse: `1-7KQEUrEfUmCVlDbweWwzKafDhw7u4nl`
-  - Music Videos - Muse: `1TeKxw7M-JHJoUn6T2-1RfRmRVEXPDsgd`
+  - Books - Muse: `[DRIVE ID]`
+  - Audiobooks - Muse: `[DRIVE ID]`
+  - Music Videos - Muse: `[DRIVE ID]`
   - Movies - Muse: `1odkXjQPpy1DNXkJcm2cWgRRopGLXao8S`
 - Every project gets its OWN subfolder `"<Title> - Muse"` inside its category folder,
   created FIRST, holding ALL project files. File names carry "- Muse".
@@ -30,17 +30,17 @@ Verify a connection is healthy before promising work that depends on it.
 - Binary: `/opt/hatch/bin/tts synthesize-script` (cast script file in → MP3 out).
   Script format: one chunk per line, `Speaker: text`; speakers resolved through the
   project's voice map (see `01_BOOK_WRITING_BLUEPRINT.md` Part C).
-- Resumable per-book drivers (pattern): `~/workspace/audiobooks/run_mud_cast.sh`,
+- Resumable per-book drivers (pattern): `~/workspace/[PROJECT PATH] PATH]`,
   `run_einstein_cast.sh`. **Run ONE driver at a time** — concurrent drivers make the
   backend return empty audio (26-byte chunks) for the second driver.
 - Failure mode: exact-string poison chunks, incl. SILENT drops — full playbook in
   `01_BOOK_WRITING_BLUEPRINT.md` Part C, Step 3; evidence in
-  `~/workspace/audiobooks/diag/`.
+  `~/workspace/[PROJECT PATH] PATH]`.
 - Finishing: loudnorm `I=-16:TP=-1.5:LRA=11`, output 44.1 kHz stereo 96 kbps.
   `bc` is NOT installed on this machine.
 
 ## TRANSCRIPTION — faster-whisper
-- Python: `~/workspace/bookwriter/venv/bin/python` (faster-whisper installed there).
+- Python: `~/workspace/[PROJECT PATH] PATH]` (faster-whisper installed there).
   Feed raw numpy PCM.
 - Music videos: medium model, VAD off for reverb vocals, windowed passes with
   per-window JSON checkpoints; small model fallback under load (OOM). Word-level
@@ -60,7 +60,7 @@ All long renders redirect to log files (`>> build.log 2>&1`); poll with tail/gre
   `ffmpeg -i <file> -vf "select='...',tile=7x3" sheet.jpg` (builders generate per-segment
   frames then tile; read every frame before delivery).
 - MTVai bug overlay (the `-loop 1` law — see `03_MUSIC_VIDEO_BLUEPRINT.md` Step 8):
-  `ffmpeg -i final.mp4 -loop 1 -t <dur> -i ~/workspace/musicvideo/branding/mtvai_bug.png -filter_complex "[0:v][1:v]overlay=10:main_h-overlay_h-10[v]" -map "[v]" -map 0:a -c:v libx264 -crf 20 -c:a copy -shortest out.mp4`
+  `ffmpeg -i final.mp4 -loop 1 -t <dur> -i ~/workspace/[PROJECT PATH] PATH] -filter_complex "[0:v][1:v]overlay=10:main_h-overlay_h-10[v]" -map "[v]" -map 0:a -c:v libx264 -crf 20 -c:a copy -shortest out.mp4`
 - Bug corner crop (write INSIDE the workspace, never /tmp):
   `ffmpeg -ss <t> -i branded.mp4 -frames:v 1 -vf "crop=220:110:0:610" qa_parent/corner_t<t>.png`
   (crop box sized/positioned to the lower-left bug on a 1280×720 frame; adjust for
@@ -89,7 +89,7 @@ All long renders redirect to log files (`>> build.log 2>&1`); poll with tail/gre
 - Downloads: owner download gives the MP3. **Download allowance is finite** (Pro plan;
   refreshes on the plan's monthly date — Nov 30 2026 in the current cycle). A download
   can silently produce NO file — verify size on disk before reporting success.
-- Downloads land in the shared pool `~/workspace/browser_downloads/sess-*/` — copy each
+- Downloads land in the shared pool `~/workspace/[PROJECT PATH] PATH]` — copy each
   MP3 into its project folder immediately, with its title.
 - Signed-stream workarounds do NOT work (bare CDN URL returns "MissingKey"; browser
   agents cannot read an audio element's currentSrc). If the allowance is 0, the songs
@@ -142,7 +142,7 @@ All long renders redirect to log files (`>> build.log 2>&1`); poll with tail/gre
 - **Amazon blocks AI-agent use** (Conditions of Use notice at sign-in). Muse prepares
   the packet; Kenneth lists in his own account. Full packet spec:
   `01_BOOK_WRITING_BLUEPRINT.md` Part B; copy-paste pack:
-  `~/workspace/kdp/KDP_LISTING_PACK.md`.
+  `~/workspace/[PROJECT PATH] PATH]`.
 
 ## ELEVENLABS / SFX
 - ElevenLabs: possible source for voices/effects; Kenneth's credits there are
@@ -155,7 +155,7 @@ All long renders redirect to log files (`>> build.log 2>&1`); poll with tail/gre
 - Detached (nohup) jobs can die silently on service/VM restarts, and can also outlive
   a dead parent agent — design skip-if-exists/resumable; verify by output growth and
   done-markers; adopt surviving detached processes instead of duplicating them.
-- Attachments/QA images: serve and write from `~/workspace/...` paths — /tmp
+- Attachments/QA images: serve and write from `~/workspace/[PROJECT PATH] PATH]` paths — /tmp
   attachments and crops have read back as "not found"/unavailable.
 
 *Added 2026-11-01 — initial blueprint capture.*
@@ -170,8 +170,8 @@ Why (Kenneth's words in substance): finding and pinpointing the problems first, 
 
 ## LOVABLE DAILY OPERATING SYSTEM (Kenneth, Nov 5 2026, ~3:20 PM ET — Keymaker's lane)
 - **Credits:** Lovable gives 5 free credits/day, resetting 8:00 PM ET. Reserved for the MAIN WEBSITE (⭐AI-WEBTOOLS.COM -REAL) unless something is really broken elsewhere.
-- **Daily watch:** Keymaker monitors ALL Lovable sites/apps daily, using the main site like a real user; defects pinpointed in ~/workspace/kdp/LOVABLE_WATCH_LOG.md (per the Lovable Fix Mechanism: test fully → document pinpointed → ONE prompt).
-- **7:00 PM ET daily:** the day's ONE comprehensive prompt stands copy-paste ready at ~/workspace/kdp/LOVABLE_DAILY_PROMPT.md and posted in Keymaker's chat — carrying the YouTube video sync (channel videos missing from the three music-video sections, the book promo area, the pins player, the MTVai main page, each named by title + ID) plus the day's noted problems.
+- **Daily watch:** Keymaker monitors ALL Lovable sites/apps daily, using the main site like a real user; defects pinpointed in ~/workspace/[PROJECT PATH] PATH] (per the Lovable Fix Mechanism: test fully → document pinpointed → ONE prompt).
+- **7:00 PM ET daily:** the day's ONE comprehensive prompt stands copy-paste ready at ~/workspace/[PROJECT PATH] PATH] and posted in Keymaker's chat — carrying the YouTube video sync (channel videos missing from the three music-video sections, the book promo area, the pins player, the MTVai main page, each named by title + ID) plus the day's noted problems.
 - **8:05 PM ET daily:** the spend run sends that prompt on the REAL project only, publishes via the top-right button, verifies live. Crons: lovable-daily-watch (19:00 ET) + lovable-daily-credit-run (20:05 ET); first cycle Nov 5 2026.
 - **Latitude law:** small changes + fixing what's already built = Keymaker's job, no ask. BIG changes + new features Keymaker wants = ask Kenneth first.
 - **Known limit (disclosed to Kenneth):** Keymaker's browser is desktop-width (phone emulation blocked in the harness); device variety is covered by curl/responsive-code checks; the real-phone check item stays open.
@@ -183,10 +183,10 @@ Why (Kenneth's words in substance): finding and pinpointing the problems first, 
 - mtvai.live remains a valid brand URL in bios, captions, and packages — as a route INTO aiwebtools.app, not as a separate site.
 
 ## Lovable credit discipline (Kenneth, Nov 5 2026 ~6:01 PM ET)
-The workspace's five daily credits are the AI credits the site's bots run on — at zero, the bots stop working. NO prompt sends before the 8:00 PM ET refresh. After it, one phase per day: a single prompt fixing the one or two problems the day's credits can definitely fix, priority order set by Keymaker, prompts pre-written copy-paste ready in ~/workspace/kdp/LOVABLE_FIX_PHASES.md. Publishing completed editor changes is free and goes first at the spend run. Full law: KDP_AGENT_INSTRUCTIONS.md, "CREDIT DISCIPLINE" section.
+The workspace's five daily credits are the AI credits the site's bots run on — at zero, the bots stop working. NO prompt sends before the 8:00 PM ET refresh. After it, one phase per day: a single prompt fixing the one or two problems the day's credits can definitely fix, priority order set by Keymaker, prompts pre-written copy-paste ready in ~/workspace/[PROJECT PATH] PATH] Publishing completed editor changes is free and goes first at the spend run. Full law: KDP_AGENT_INSTRUCTIONS.md, "CREDIT DISCIPLINE" section.
 
 ## CRASH PREVENTION SET (Dozer, Tech Agent — Nov 7 2026, Kenneth's crash-prevention order)
-Full text + tools: ~/workspace/agents/tech/CRASH_PREVENTION_SET.md · launch_detached.sh · proc_state.sh (smoke-tested).
+Full text + tools: ~/workspace/[PROJECT PATH] PATH] · launch_detached.sh · proc_state.sh (smoke-tested).
 1. **Detached launch, always:** every long build fires via `setsid nohup … >> build.log 2>&1 < /dev/null &` (or launch_detached.sh, which pid-files and refuses double-fires). Session-bound fires dying on teardown were the Franklin Part 2 root cause. Never fire long builds from short check sessions.
 2. **Validity, not size:** an output is DONE only when ffprobe-valid (duration in window, moov present). Skip-if-VALID; invalid tails are deleted and rebuilt. Write-to-temp → verify → rename; never overwrite a verified file in place; verified masters chmod 444.
 3. **Post-reboot recovery:** detect by boot_id change → presume every PID and waiter dead → inventory from disk (STATUS, pid files, segment counts, probe of last output) → classify complete/partial-valid/partial-invalid → re-fire ONE AT A TIME detached, verified alive at 60 s → record in STATUS same turn.
@@ -254,9 +254,9 @@ THE DOCTRINE, ALL PROJECTS:
 1. OWN TOOLS FIRST. Every job that Muse's own tools can carry runs on them first. External seats are the fallback, never the default.
 2. THE IN-CLOUD TOOLS, BY NAME (no browser needed — offered right through the Muse app): **Muse video generation** (prompt-led video generation and still-to-video animation) · **Muse image generation** (stills, covers, reference images) · **ffmpeg** on this machine (assembly, edit, the MTVai bug, faststart, trims, muxing) · local transcription and probe tooling. A desk without browser access uses these and the work MOVES — it never waits for a browser.
 3. THE SPECIALTY TOOLS, BY NAME (used when a desk has live browser access on the PC workbench): **ChatGPT** — the image generation seat of record: book covers front and back generated separately, reference stills, the band stills · **Google Gemini** — the video generation seat for chained generation under the movie chain method. These are the specialty tools of this house, used for the special work they do best (Kenneth: "We will use ChatGPT and other things for special things").
-4. THE FRESH IMAGE RULE (Kenneth, same call): when generating music video material with Kenneth in it on our own generator, feed it his fresh reference image (~/workspace/profile-images/user-profile-reference.jpg, verified image bytes) and use the same house prompt form as the ChatGPT banks — Kenneth starring, the Light Within burning in his chest, angels of pure light at his side, abstract light code never legible, plain surfaces plain, no text or branding. The generator does not require an image (it has made Kenneth from prompt alone), but the fresh image is the default feed for likeness.
+4. THE FRESH IMAGE RULE (Kenneth, same call): when generating music video material with Kenneth in it on our own generator, feed it his fresh reference image (~/workspace/[PROJECT PATH] PATH] verified image bytes) and use the same house prompt form as the ChatGPT banks — Kenneth starring, the Light Within burning in his chest, angels of pure light at his side, abstract light code never legible, plain surfaces plain, no text or branding. The generator does not require an image (it has made Kenneth from prompt alone), but the fresh image is the default feed for likeness.
 5. CARVE-OUTS: work already in flight on an external seat finishes there (no mid-flight swap that loses work) · seats Kenneth named by a specific law stand until he changes them (his KDP clicks; the spa commercial's named form) · if our own generator fails the gate twice on the same shot, the external seat takes that shot, named to Liz the same turn.
-6. FIRST PROOF (same evening): Universe in My Chest K3 — a seat the external generator had refused — landed on Muse video generation at the first attempt and stood at the gate; and Liz generated three Kenneth band-performance clips (trumpet at the eclipse arena · drums on the aurora ice plain · saxophone in the wheat field at sunset) on Muse video generation with the fresh image, 10 seconds each, banked at ~/workspace/musicvideo/band_stills_library/own_generator_round_1/.
+6. FIRST PROOF (same evening): Universe in My Chest K3 — a seat the external generator had refused — landed on Muse video generation at the first attempt and stood at the gate; and Liz generated three Kenneth band-performance clips (trumpet at the eclipse arena · drums on the aurora ice plain · saxophone in the wheat field at sunset) on Muse video generation with the fresh image, 10 seconds each, banked at ~/workspace/[PROJECT PATH] PATH]
 7. The email of record carrying this doctrine to every team holding handed-out music video work: "@ ALL TEAMS FROM LIZ — Use your own tools for the music video work — effective now" (sent Nov 25 2026, ~7:34 PM ET, to the team leads with the full CC set).
 
 
@@ -276,10 +276,10 @@ THE PRODUCTION GPTs, BY NAME AND LINK:
 5. **Movie Trailer & Poster GPT (ChatGPT)** — https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt — the poster and trailer seat for the company's films: theatrical one-sheets (title large · author name KG Bastian in the smallest lettering) and trailer work.
 
 WORKING CONVERSATIONS OF RECORD (links kept for continuity, a distinct class from the tools above):
-- **Create Fantasy Franchise** (the Singularity Chronicles / Bell Rings origin conversation) — https://chatgpt.com/c/6b0869fc-e670-83ea-8720-2c7e28d24fac
-- **The Bell Rings book project** (Book Writer GPT V7) — https://chatgpt.com/g/g-I9Dcfoe4m-book-writer-gpt-for-long-chapter-books-v7/c/6b086b02-60fc-83e9-871d-f8db3dabce60
-- **Movie Scene Maker — Bell Rings Scene 1** — https://chatgpt.com/g/g-680ea46ceb708191b9dcb9a4d2983f4f-movie-scene-maker-gpt/c/6b086fe1-00a8-83e9-9de3-8ed5ba3bf0a0
-- **Movie poster creation** (Poster GPT) — https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/6b087023-cf40-83ea-8fab-1e77fa2f2b53
+- **Create Fantasy Franchise** (the Singularity Chronicles / Bell Rings origin conversation) — https://chatgpt.com/c/[CHAT ID]
+- **The Bell Rings book project** (Book Writer GPT V7) — https://chatgpt.com/g/g-I9Dcfoe4m-book-writer-gpt-for-long-chapter-books-v7/c/[CHAT ID]
+- **Movie Scene Maker — Bell Rings Scene 1** — https://chatgpt.com/g/g-680ea46ceb708191b9dcb9a4d2983f4f-movie-scene-maker-gpt/c/[CHAT ID]
+- **Movie poster creation** (Poster GPT) — https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/[CHAT ID]
 
 
 ### REGISTER RIDER — DIRECT URLS + THE MODEL DOCTRINE (Kenneth's direct order, Thu Nov 26 2026, ~12:47 PM ET)
@@ -291,8 +291,8 @@ Kenneth's words: "all tools save urls — we made many tools for our projects �
 
 REGISTER ADDENDUM — links surfaced in production, Thu Nov 26 2026:
 6. **Movie Script Writer GPT (ChatGPT, by Kenneth G Bastian)** — https://chatgpt.com/g/g-ZoZ12NUed-movie-script-writer-gpt — the GPT seat the Movie Script Writer app (item 3) routes to; the Bell Rings 30-scene movie outline was generated in it.
-- Working conversation: **The Bell Rings movie project (Movie Script Writer GPT)** — https://chatgpt.com/g/g-ZoZ12NUed-movie-script-writer-gpt/c/6b087022-2da4-83e9-bd8f-54ab33729b8f
-- Working conversation: **Movie Scene Maker — Bell Rings Scene 1 package** (the package of record; the earlier conversation …/c/6b086fe1… would not load under a ChatGPT temporary limit) — https://chatgpt.com/g/g-680ea46ceb708191b9dcb9a4d2983f4f-movie-scene-maker-gpt/c/6b0870ad-90e0-83e9-b32b-b254ef0762c5
+- Working conversation: **The Bell Rings movie project (Movie Script Writer GPT)** — https://chatgpt.com/g/g-ZoZ12NUed-movie-script-writer-gpt/c/[CHAT ID]
+- Working conversation: **Movie Scene Maker — Bell Rings Scene 1 package** (the package of record; the earlier conversation …/c/6b086fe1… would not load under a ChatGPT temporary limit) — https://chatgpt.com/g/g-680ea46ceb708191b9dcb9a4d2983f4f-movie-scene-maker-gpt/c/[CHAT ID]
 
 - **Book Writer GPT (ChatGPT, second door — handed by Kenneth, Nov 26 2026, ~12:57 PM)** — https://chatgpt.com/g/g-F09wUSmod-book-writer-gpt — inscribed the turn it was handed over; its working relationship to the V7 seat is read at first use and noted here.
 - **Movie Scene Maker GPT (app)** — https://moviescenemakergpt.lovable.app/?via=aiwebtools — the scene maker's app door, beside its ChatGPT GPT seat (item 4).
@@ -302,7 +302,7 @@ Kenneth's words: "they are all on the main sites — go to them, gather each of 
 THE LAW: (1) Liz maintains a DIRECTORY OF DIRECT URLS for the whole custom-named GPT suite the company made — gathered from the tools' own pages on the main sites, reconciled against the directory spreadsheet of record in Drive ("Featured Custom GPTs – Master List (547 cards)," Drive id 13spl0BuxIlomcBxOIpN-g3jWG8T6SWPChgLWtC_mUmE, until superseded). (2) The full suite is UTILIZED IN ALL PRODUCTIONS TO THE MAX — every production routes through every company GPT that serves its line, at the strongest model seat available, per the Model Doctrine above. A production that leaves a serving company tool unused is under-produced by definition.
 
 ### THE DIRECTORY OF RECORD — DOWNLOADED AND IN USE (Thu Nov 26 2026, ~1:00 PM ET)
-The directory spreadsheet Kenneth named is DOWNLOADED from Drive and parsed: **"Featured Custom GPTs – Master List (547 cards)"** (Drive id 13spl0BuxIlomcBxOIpN-g3jWG8T6SWPChgLWtC_mUmE) — local copies: `~/workspace/tools_directory/Featured_Custom_GPTs_Master_List_547.xlsx` (135,603 B) + the working extract `~/workspace/tools_directory/DIRECTORY.csv`. **577 entries**, each with its direct Card Link and its operational-instructions document link: 257 ChatGPT GPTs · 187 Perplexity bots · 125 Lovable apps · 6 Gemini Gems · 2 other. This spreadsheet is the directory of record; the register above names the working seats, the CSV carries the whole suite.
+The directory spreadsheet Kenneth named is DOWNLOADED from Drive and parsed: **"Featured Custom GPTs – Master List (547 cards)"** (Drive id 13spl0BuxIlomcBxOIpN-g3jWG8T6SWPChgLWtC_mUmE) — local copies: `~/workspace/[PROJECT PATH] PATH]` (135,603 B) + the working extract `~/workspace/[PROJECT PATH] PATH]`. **577 entries**, each with its direct Card Link and its operational-instructions document link: 257 ChatGPT GPTs · 187 Perplexity bots · 125 Lovable apps · 6 Gemini Gems · 2 other. This spreadsheet is the directory of record; the register above names the working seats, the CSV carries the whole suite.
 THE PRODUCTION CORE (direct links, from the sheet):
 - Children's Picture Book Maker GPT (app) — https://childrensbookmaker.lovable.app/?via=aiwebtools
 - Coloring Book Generator GPT (app) — https://coloringbookgeneratorgpt.lovable.app/?via=aiwebtools
@@ -326,16 +326,16 @@ The site walk reconciled the four flagship seats against their own pages (all co
 - **Podcast Script Writer GPT (app)** — https://podcastwritergpt.lovable.app/?via=aiwebtools
 - **PlayWriter GPT (app)** — https://playwritergpt.lovable.app/
 - **StageMaster AI Suite (app)** — https://stagemasterai.lovable.app/ · **Theater Set Design GPT** — https://chatgpt.com/g/g-67cde1ee39748191b7b3721323131801-theater-set-design-gpt · **Costume Design GPT** — https://chatgpt.com/g/g-67cde23ac77081918dfbfb17831e408d-costume-design-gpt · **Choreography GPT** — https://chatgpt.com/g/g-67cde6205164819189f48fefadc02991-choreography-gpt · **Stage Lighting GPT** — https://chatgpt.com/g/g-67cde71b4f208191836a7db7efb9f1d2-stage-lighting-gpt
-- **THE SITE'S OWN DIRECTORY DOWNLOAD:** aiwebtools.app carries a "DOWNLOAD 5,437 AI TOOLS (CSV)" button (the ALL AI TOOLS page + every tool page's footer); the file is downloaded and banked at ~/workspace/tools_directory/ai_tools_directory_5437.csv (5,437 rows) beside the Master List spreadsheet — the two directories ride together as the directory set of record.
+- **THE SITE'S OWN DIRECTORY DOWNLOAD:** aiwebtools.app carries a "DOWNLOAD 5,437 AI TOOLS (CSV)" button (the ALL AI TOOLS page + every tool page's footer); the file is downloaded and banked at ~/workspace/[PROJECT PATH] PATH] (5,437 rows) beside the Master List spreadsheet — the two directories ride together as the directory set of record.
 - NOTED: no company custom Audiobook GPT exists on the site (audiobook line runs on its own standing tools); the Movie Trailer Poster GPT has no standalone directory detail page — its site entry is the in-site runner; its direct door is the ChatGPT GPT link as registered.
-- WORKING CONVERSATIONS ADDENDUM (Thu Nov 26 2026): Draconari book project (Book Writer GPT V7) https://chatgpt.com/g/g-I9Dcfoe4m-book-writer-gpt-for-long-chapter-books-v7/c/6b087433-fe0c-83e9-8fd9-719930251f93 · Draconari movie project (Movie Script Writer GPT) https://chatgpt.com/g/g-ZoZ12NUed-movie-script-writer-gpt/c/6b087447-27fc-83ea-bd90-676e90c6320a · Galactic Gambit poster https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/6b08710e-1300-83e9-8b9e-d4e3a774df4b · THE WAR WITHIN poster https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/6b087180-bab4-83ea-87fc-9ad7c4a92338.
+- WORKING CONVERSATIONS ADDENDUM (Thu Nov 26 2026): Draconari book project (Book Writer GPT V7) https://chatgpt.com/g/g-I9Dcfoe4m-book-writer-gpt-for-long-chapter-books-v7/c/[CHAT ID] · Draconari movie project (Movie Script Writer GPT) https://chatgpt.com/g/g-ZoZ12NUed-movie-script-writer-gpt/c/[CHAT ID] · Galactic Gambit poster https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/[CHAT ID] · THE WAR WITHIN poster https://chatgpt.com/g/g-6814ab172de081918023593ce10d791d-movie-trailer-poster-gpt/c/[CHAT ID].
 
 ### COLLEGE DEGREE SEATS — inscribed (Thu Nov 26 2026, ~11:57 PM ET, Kenneth's College Degree line launch)
 The College Degree line's seats of record, added to the register on Kenneth's direct order at the line's launch (the full line protocol: Blueprint 38_COLLEGE_DEGREE_PROGRAMS.md):
 - **College Degree GPT (app)** — https://college-degree-gpt.lovable.app/?via=aiwebtools — the working seat: full degree programs generated, fully taught, compiled into one course book per degree; the app also hosts the FREE downloadable degree PDFs (one fresh degree added to the lineup daily).
 - **College Degree GPT (Perplexity edition)** — https://www.perplexity.ai/projects/college-degree-gpt-HbW_VTRiQNiPBtUqbSPe4g
 - **College Professor GPT** — https://chatgpt.com/g/g-68c049b652f8819195c722dbd4971797-college-professor-gpt — the professor-voice seat (institution emulation: each degree emulates the most fleshed-out program among the top three schools for its field, in that school's teaching methods and professor voice).
-- **College Degree GPT — Lovable project (the build of record)** — https://lovable.dev/projects/498c74af-a782-4b32-94ff-f143a187fccd
+- **College Degree GPT — Lovable project (the build of record)** — https://lovable.dev/projects/[CHAT ID]
 
 ---
 

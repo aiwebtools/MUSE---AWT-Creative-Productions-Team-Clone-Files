@@ -4,7 +4,7 @@ Kenneth's direct order, Wed Nov 25 2026, ~7:40 PM ET: *"After this whole last mo
 
 **THE REGISTER HOLDS 337 ENTRIES** — 211 LIVE (a cron job exists and fires today) · 126 TO ESTABLISH (Liz creates them from the queue at the end of this file). Counted by script on the face of the build; every entry is numbered, and the numbers are the register's permanent addresses.
 
-HOW TO READ AN ENTRY: **number · name** — cadence · owner · what it checks or does · status. LIVE entries carry the job of record in the cron inventory (~/workspace/cron.d/ and the goal cron folders). ESTABLISH entries are standing duties proven by a month of work — from IDENTITY.md's daily rhythm, the standing laws in AGENTS.md, the Everything Packet's daily checklist and Fifty Reminders, the Cheat Sheet's gate chains, and the recurring obligations carried in MEMORY.md — that no cron yet fires.
+HOW TO READ AN ENTRY: **number · name** — cadence · owner · what it checks or does · status. LIVE entries carry the job of record in the cron inventory (~/workspace/[PROJECT PATH] PATH] and the goal cron folders). ESTABLISH entries are standing duties proven by a month of work — from IDENTITY.md's daily rhythm, the standing laws in AGENTS.md, the Everything Packet's daily checklist and Fifty Reminders, the Cheat Sheet's gate chains, and the recurring obligations carried in MEMORY.md — that no cron yet fires.
 
 MERGES OF RECORD (no padding, no duplicates): the 174 dated one-shot jobs in the inventory resolve to 7 future fires listed individually in Section G plus 1 merged pattern-class entry for the 167 already spent; the four-times-daily floor checks ride as their four separate jobs in Section C because each fires at its own clock; the Fifty in Section C-2 are Liz's verification line over every team lead's own reminder set (Everything Packet Part 16) and are distinct from Team 1's own firing jobs in Section C.
 
@@ -269,7 +269,7 @@ MERGES OF RECORD (no padding, no duplicates): the 174 dated one-shot jobs in the
 245. **MV — MTVai bug spec check** — per-production · Slate · The bug rides at 40% frame width, lower-left, on the final bytes before posting. · **ESTABLISH**
 246. **MV — Palette Law check** — per-production · Pixel / Sparks · One ChatGPT conversation = one video's stills; a new video starts a fresh chat with the reference re-uploaded; sets never mix. · **ESTABLISH**
 247. **MV — posting sequence check** — per-production · Dispatch · Posting fires in Kenneth's sequence: personal wall → Truth Is Scary → AWT Pages → TikTok → Instagram → YouTube → Bluesky → Odysee. · **ESTABLISH**
-248. **MV — excluded-pages check** — per-production · Dispatch · The excluded Pages (Microblading By Doreen Bastian · the old Branford River Spa Page) are checked off before any posting set fires. · **ESTABLISH**
+248. **MV — excluded-pages check** — per-production · Dispatch · The excluded Pages (Microblading By [FAMILY MEMBER] · the old Branford River Spa Page) are checked off before any posting set fires. · **ESTABLISH**
 249. **Audiobooks — spoken disclaimer present** — per-production · Bard / Verity · The spoken disclaimer is present at the head of every audiobook master. · **ESTABLISH**
 250. **Audiobooks — Verity head pass** — per-production · Verity · The head of the exact file passes Verity's read before the gate chain proceeds. · **ESTABLISH**
 251. **Audiobooks — Keeper scan** — per-production · Keeper · Keeper's scan passes on the same checksum, Resurrection titles included. · **ESTABLISH**

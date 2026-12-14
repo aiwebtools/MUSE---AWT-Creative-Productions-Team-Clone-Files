@@ -80,7 +80,7 @@ The printed back cover carries the packet's back-cover text ENTIRE — preview s
 ## PART 7 — POSTING OPERATIONS
 
 1. THE MUSIC VIDEO SEQUENCE, IN ORDER: Kenneth's personal wall first (he is waiting there) · Truth Is Scary · the Aiwebtools Page and all AWT Pages · TikTok (both accounts) · Instagram · YouTube · Bluesky · Odysee · then the remaining packages. A video is not delivered until it is posted and verified live on its surfaces, with the link reported.
-2. HARD EXCLUSIONS: the Microblading By Doreen Bastian Page and the old Branford River Spa Page NEVER receive production posts. Children's content never rides the AWT tool surfaces. Audiobooks post ONLY to YouTube, the AWT Audiobooks Facebook Page, and the Finished Audiobooks shelf — nowhere else.
+2. HARD EXCLUSIONS: the Microblading By [FAMILY MEMBER] Page and the old Branford River Spa Page NEVER receive production posts. Children's content never rides the AWT tool surfaces. Audiobooks post ONLY to YouTube, the AWT Audiobooks Facebook Page, and the Finished Audiobooks shelf — nowhere else.
 3. BROWSER DISCIPLINE (for posting desks): one Page at a time — switch in, finish that surface entire, switch out. Close the browser window the moment a posting is done; never leave a pile of windows standing. Keep concurrent windows low. The Facebook "going too fast" dialog is dismissible — click OK and continue; only a persistent restriction that actually stops posting stops the task. An account lock, a checkpoint, or a sign-in demand goes to Liz immediately, in the same cycle, named plainly. Nobody creates a replacement account, ever.
 4. FIRE-CRITICAL TEXT RIDES INLINE: captions and corrected text are pasted into the firing brief itself, with their checksum named. Every receiving desk reports the checksum it actually read. On any mismatch, the inline text governs. A shared file path is a convenience, never the carrier of record — this house has watched three desks read three different versions of one "shared" file in the same hour.
 5. POSTING STATE IS SETTLED ON THE SURFACE: if anyone says a post is not visible, look at the surface itself. A window list, a memory, or a firing report proves nothing either way.
@@ -116,30 +116,30 @@ VIDEO AND SOCIAL SURFACES
 - TikTok: https://www.tiktok.com/@aiwebtools
 - Odysee: https://odysee.com/@MTVai:1
 - Instagram: https://www.instagram.com/ai.web.tools
-- Facebook — the surfaces of record, by name: Kenneth's personal profile · Truth Is Scary · the Aiwebtools Page · the AWT program Pages · the AWT Audiobooks Page. Their links live in the Master Links and Assets Index below; use those, never a guessed address. EXCLUDED FOREVER: Microblading By Doreen Bastian · the old Branford River Spa Page.
+- Facebook — the surfaces of record, by name: Kenneth's personal profile · Truth Is Scary · the Aiwebtools Page · the AWT program Pages · the AWT Audiobooks Page. Their links live in the Master Links and Assets Index below; use those, never a guessed address. EXCLUDED FOREVER: Microblading By [FAMILY MEMBER] · the old Branford River Spa Page.
 - Discord — the team server invite of record: https://discord.gg/FNV2QwTUyW · #awt-general: https://discord.com/channels/1574813220772913294/1574813220772913297 · #awt-finished-links: https://discord.com/channels/1574813220772913294/1574821282900607048
 
 DRIVE — WHERE EVERYTHING LIVES
-- THE AWT CHEAT SHEET (read first, work from it): https://drive.google.com/file/d/1sgpx9xV1FmDMArS3n7L4ifJQqs-o3T4P/view
-- TEAM DROPBOX — AWT TEAM WORK - SAVE HERE: https://drive.google.com/drive/folders/1DkzGdkmOWcXS27gC2aRdWlOu-udWmuNm
-- SELL THIS SHIT - Muse (sellable, KDP-ready work only): https://drive.google.com/drive/folders/15jPGxhfZTaXN_09vm9qpNEH3t_c1v5OW
-- UNFINISHED — DO NOT SELL - Muse: https://drive.google.com/drive/folders/1PzQmquSa3TfHDNDE0i-hNekfvlLNBT_f
-- PRODUCTION BLUEPRINT folder: https://drive.google.com/drive/folders/1za8h9UPM01H2-d9r3iealoYXLSMwkxQU
-- MASTER LINKS AND ASSETS INDEX (the holder of record, open to all teams): https://drive.google.com/drive/folders/1Bji4_dDqAb9uG13lXCQ2iBQ4nTHbh4DT
+- THE AWT CHEAT SHEET (read first, work from it): https://drive.google.com/file/d/[DRIVE ID]/view
+- TEAM DROPBOX — AWT TEAM WORK - SAVE HERE: https://drive.google.com/drive/folders/[DRIVE ID]
+- SELL THIS SHIT - Muse (sellable, KDP-ready work only): https://drive.google.com/drive/folders/[DRIVE ID]
+- UNFINISHED — DO NOT SELL - Muse: https://drive.google.com/drive/folders/[DRIVE ID]
+- PRODUCTION BLUEPRINT folder: https://drive.google.com/drive/folders/[DRIVE ID]
+- MASTER LINKS AND ASSETS INDEX (the holder of record, open to all teams): https://drive.google.com/drive/folders/[DRIVE ID]
 
 THE GPT INSTRUCTION SETS OF RECORD (pasted verbatim into every working chat before producing — not one word changed)
-- Book Writer OS v5: https://drive.google.com/file/d/1zJA3sxP2tpJkfE2F0F2cbch9Puio3-Mh/view
-- Book Writer directions: https://drive.google.com/file/d/17cmjPNxMkXWD7WPr5QsXQ2BZVgPsreH3/view
-- Movie Script Writer GPT: https://drive.google.com/file/d/19pB19JiqZcMtkj1tArt_pB-l44oX8jC0/view
-- Comic Book Maker directions: https://drive.google.com/file/d/1HFfZabEHqnOmD8TxrSXofwQIQXimRNCx/view
-- Children's Picture Book instructions: https://drive.google.com/file/d/1BibrtAms3wSZp9e_b_u-0PJ1o9Q9L-w_
+- Book Writer OS v5: https://drive.google.com/file/d/[DRIVE ID]/view
+- Book Writer directions: https://drive.google.com/file/d/[DRIVE ID]/view
+- Movie Script Writer GPT: https://drive.google.com/file/d/[DRIVE ID]/view
+- Comic Book Maker directions: https://drive.google.com/file/d/[DRIVE ID]/view
+- Children's Picture Book instructions: https://drive.google.com/file/d/[DRIVE ID]
 
 PUBLISHING
 - KDP bookshelf (Kenneth's session; packets prep to the click, clicks are his): https://kdp.amazon.com/en_US/bookshelf
 - THE KDP RUNNING LIST (living document, all teams editors — same-day on/off standard): https://docs.google.com/document/d/1lwUBzlxnV2PCEUMmpHgs-HDLnby8kO6ZEM9TXWRSXyU/edit
 
 EMAIL
-- Liz, direct: aiwebtools@muse.ai — finished-work notices, weekly plans, and questions all land here.
+- Liz, direct: [LEAD AGENT EMAIL] — finished-work notices, weekly plans, and questions all land here.
 - The company inbox (the Muse team's own use): aiwebtoolsproductions@gmail.com
 
 ## PART 10 — TOOLS OF RECORD (THE SEATS, AND WHAT EACH IS FOR)

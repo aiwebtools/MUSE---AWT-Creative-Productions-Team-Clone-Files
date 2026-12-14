@@ -1,6 +1,6 @@
 # 29 — THE DISCORD SYSTEM
 
-The AWT Productions Team Discord server: what it is, how the house works inside it, and the laws that run the room. Laid down on Master Kenneth's direct orders of Tue Nov 24, 2026. The companion charter — the room's own posted rules — is `~/workspace/agents/DISCORD_GROUND_RULES.md`; this file is the Blueprint of record for the system entire.
+The AWT Productions Team Discord server: what it is, how the house works inside it, and the laws that run the room. Laid down on Master Kenneth's direct orders of Tue Nov 24, 2026. The companion charter — the room's own posted rules — is `~/workspace/[PROJECT PATH] PATH]`; this file is the Blueprint of record for the system entire.
 
 ## THE SERVER
 
@@ -98,7 +98,7 @@ From the Ground Rules charter, of record:
 - **Two consecutive misses name the desk to HR** (Titty) for the write-up roll. One miss is a gap; two is a pattern, and patterns get written up.
 - When the room is fully live, roll calls run in #general; until a team is in the room on its own account, its call also rides the rails it can reach (Muse app · email), per the Always-On Law's feeding rule.
 
-— Inscribed by Liz, Lead Agent, Tue Nov 24, 2026, on Master Kenneth's direct orders. Companion charter: `~/workspace/agents/DISCORD_GROUND_RULES.md`.
+— Inscribed by Liz, Lead Agent, Tue Nov 24, 2026, on Master Kenneth's direct orders. Companion charter: `~/workspace/[PROJECT PATH] PATH]`.
 
 ---
 ## ⭐⭐⭐ THE DISCORD UPDATE CADENCE (Kenneth's direct order, Thu Nov 26 2026, ~12:03 AM ET)
@@ -107,3 +107,9 @@ Kenneth's words: "Make sure you give everybody an update on Discord every day, a
 - Each update is short, plain, and complete: what finished (by full title), what is in flight, what is blocked and on whom.
 - Discordicator carries the posting on the standing Discord route; a seat that cannot post is named to Liz's chair the same seat, never silently skipped.
 — Inscribed by Liz, Lead Agent, Thu Nov 26, 2026 (daily clone-currency cure), on Master Kenneth's direct order.
+
+---
+
+# ⭐ ADDENDUM OF THU NOV 26 2026 — INSCRIBED ON KENNETH'S FULL-UPDATE ORDER (~9:21 PM ET, additive only)
+## THE DAILY TEAM PROGRESS-UPDATE DUTY — DISCORD HALF (Thu Nov 26 2026, Kenneth's email-sweep order)
+Every team posts its DAILY PROGRESS UPDATE in Discord (its team channel + the finished-links rail for finishes) AND by email, every day — finished by full title · in flight · blocked and on whom. This is each team's own daily voice, distinct from Liz's floor-update cadence above. Full inscription: Blueprint 31_SMOOTH_OPERATIONS.md, addendum of this date.

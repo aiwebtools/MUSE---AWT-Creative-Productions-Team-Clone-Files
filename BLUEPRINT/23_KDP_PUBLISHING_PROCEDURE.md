@@ -20,7 +20,7 @@ Nothing half-done. For every title, on every format:
 - Pricing is checked correct **for profit** on every format.
 - **AI disclosure, in Kenneth's words:** original content; AI used minimally, just for some editing — when the question comes, write **ChatGPT** one time, minimal editing, and the same for images.
 
-**State of the catalog at this file's writing (Nov 18, 2026, from Keymaker's inventory of record, ~/workspace/kdp/KDP_READY_INVENTORY_2026-11-18.md):** 3 titles already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item named. Global's certification governs what carries the star: Class A (29) certified now, Class B (13 cover-cure chapter books) on conform + re-scan.
+**State of the catalog at this file's writing (Nov 18, 2026, from Keymaker's inventory of record, ~/workspace/[PROJECT PATH] PATH]):** 3 titles already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item named. Global's certification governs what carries the star: Class A (29) certified now, Class B (13 cover-cure chapter books) on conform + re-scan.
 
 ## STEP 1 — THE PACKET (production side)
 
@@ -31,7 +31,7 @@ A finished book becomes a KDP packet before it is a listing. The packet stands i
 - "[Title] — FRONT COVER" and "[Title] — BACK COVER" images, each in BOTH JPEG and PNG.
 - The folder titled "⭐ [Title] — COMPLETED — READY FOR SALE (KDP) — [date]".
 - **The click test governs:** Kenneth opens the folder cold and knows what to click and what to paste.
-- Local packet folders (~/workspace/kdp/<slug>/) are the production record and keep their working names; the click-test form governs the Drive homes.
+- Local packet folders (~/workspace/[PROJECT PATH] PATH]<slug>/) are the production record and keep their working names; the click-test form governs the Drive homes.
 
 ## STEP 2 — THE COVER PROOF GATE (Parcel, inside Global's READY scan)
 
@@ -39,7 +39,7 @@ The cover hand of record (Parcel, where Parcel renders) proofreads the **exact s
 
 **THE FRONT-PARAGRAPH RULE (inscribed Thu Nov 19, 2026 — the Tubman Flag #1 lesson, ratified at Liz's chair): a descriptive paragraph on a FRONT cover is a DEFECT, whatever its wording.** A front carries the series line, the title in its governing form, the subtitle, the author, and the art — no prose paragraph, no reconstruction note, no blurb text. Such matter belongs in the front matter and on the back cover. A proof that reads a front paragraph as a designed element is struck as precedent (the Nov 17 Tubman proof so read it and passed it; Master Kenneth's live test rejected the class on sight, Nov 18–19, 2026). Any front carrying a paragraph is NOT READY; the cure drops the paragraph layer and nothing else, and the fresh proof runs on the cured bytes.
 
-- **FRONT:** title exact (the full Title Form Law form entire on Resurrection titles — "Chasing ___: The AI Resurrection Diary of [Name]") · author name spelled right — **KG Bastian** on Kenneth's books, **V.C. Bastian** on Vanessa's · series branding correct · subject's likeness only, never Kenneth's face · zero typos on the face or the spine.
+- **FRONT:** title exact (the full Title Form Law form entire on Resurrection titles — "Chasing ___: The AI Resurrection Diary of [Name]") · author name spelled right — **KG Bastian** on Kenneth's books, **V.C. Bastian** on the spouse's · series branding correct · subject's likeness only, never Kenneth's face · zero typos on the face or the spine.
 - **BACK:** synopsis proofread word for word off the rendered back cover (a shipping byte) · the 'A KG Bastian "AI Resurrection Diary" · aiwebtools.app' line on Resurrection titles · barcode/ISBN block present, correct, scannable · **no placeholder text, anywhere.**
 - **WRAP:** spine exact · full-wrap dimensions, trim, and bleed to KDP spec per format (paperback + hardcover) · print-grade resolution.
 - **FINISH:** ready-for-sale professional standard at thumbnail and at arm's length — hierarchy, alignment, contrast; no pixelation, no template artifacts.
@@ -86,7 +86,7 @@ No desk retries the refused route and calls it progress. The packet is always fi
 
 ## THE V.C. BASTIAN STANDING WATCH (Kenneth, Nov 18, 2026)
 
-**Vanessa's books count as ours.** Anything she uploads that is not fully published gets fixed and gotten live — drafts never sit. The standing example at this file's writing:
+**the spouse's books count as ours.** Anything she uploads that is not fully published gets fixed and gotten live — drafts never sit. The standing example at this file's writing:
 
 - **"The House at Blackwood Hollow: Book One of The Blackwood Chronicles" by V.C. Bastian** — Kindle eBook LIVE ($4.99, submitted Nov 7, 2026, KDP Select enrolled) · Paperback DRAFT ($12.99, Continue setup, last modified Nov 18) · Hardcover DRAFT ($21.99, Continue setup, last modified Nov 7). Both print formats: fix any problems in how the setup was filled out, complete the setup, and submit so they are live.
 - **"Animal Adventures: Farm Friends: Coloring & Activity Book for Kids" by VC Bastian** — Paperback DRAFT ($9.99, Continue setup, last modified Nov 7); Kindle/Hardcover not created. Complete and put live in real book form.
@@ -113,7 +113,7 @@ Submission is not the finish. Ledger monitors **daily**, per title × format:
 ---
 
 ## AMENDMENT (Thu Nov 19 2026, Kenneth's order via Liz) — THE KDP REQUIREMENTS CHECKLIST, FOLDED ENTIRE
-Source of record: ~/workspace/kdp/KDP_REQUIREMENTS_CHECKLIST_2026-11-18.md (4,998 B · md5 55371c80189bbd16da5aa38405a079f8). The checklist below is the readiness standard for every KDP title: no title starts unless every item is present.
+Source of record: ~/workspace/[PROJECT PATH] PATH] (4,998 B · md5 55371c80189bbd16da5aa38405a079f8). The checklist below is the readiness standard for every KDP title: no title starts unless every item is present.
 
 # KDP REQUIREMENTS — EVERYTHING A TITLE MUST HAVE READY BEFORE ANYONE TOUCHES KDP
 Built Wed Nov 18, 2026, from the live full-push — every item below is a lesson paid for today. A title that arrives without any item is NOT READY and does not get started. (Liz, Lead Agent — for all teams + the KDP desk.)
@@ -139,7 +139,7 @@ Built Wed Nov 18, 2026, from the live full-push — every item below is a lesson
 
 ## 4. FIELDS — entered exactly, every title
 - Title in its series form (Resurrection diaries: "Chasing ___: The AI Resurrection Diary of [Name]", series HISTORY RESURRECTED).
-- Author: KG Bastian (Kenneth's books) · V.C. Bastian (Vanessa's books) — spelled exactly as on the cover.
+- Author: KG Bastian (Kenneth's books) · V.C. Bastian (the spouse's books) — spelled exactly as on the cover.
 - The book is NOT a public-domain work. Publishing territories = ALL territories (worldwide). (Either wrong setting caps the US royalty at 35%.)
 - AI-CONTENT DISCLOSURE — Kenneth's standard form, verbatim selections: Texts: "Some sections, with minimal or no editing" · tool: ChatGPT. Images: "One or a few AI-generated images, with minimal or no editing" · tool: ChatGPT. Translations: None. The accuracy-confirmation box gets CHECKED. No other wording, no "entire work / extensive editing" form.
 
@@ -178,7 +178,7 @@ No certification fire, submission, or report asserts a verdict that is not ENTER
 
 ## ⭐⭐ SELL FOLDER RULES (Master Kenneth's orders, Thu Nov 19, 2026)
 1. **THE MANIFEST CARRIES STATE:** sell_folder_manifest.md (in the Sell hub) carries a state word next to EVERY title — READY on finished, certified books; the true state word otherwise (LIVE with its format states · HELD — PHASE B · ONE STEP SHORT · NOT READY · IN CURE · IN REVIEW · BLOCKED) — and the manifest is reconciled to the count of record (Census's daily count + Global's register) at EVERY certification change. Readiness must read at a glance; a bare title that reads as ready when it is not is a defect.
-2. **ACCESS — VIEWER FOR EVERYONE, EDITOR ON ABSOLUTE NEED ONLY:** every team address holds VIEWER on the Sell set (hub + bundles + sub-parents); EDITOR seats are the exception and are NAMED: the owner account (Kenneth's own) and the company account's writer seat on the manifest file alone (the teams' working surface). Anyone-with-link reader stands as ordered. Named grants cannot be held by an address with no Google account (aiwebtools@muse.ai) — its viewing rides the link access.
+2. **ACCESS — VIEWER FOR EVERYONE, EDITOR ON ABSOLUTE NEED ONLY:** every team address holds VIEWER on the Sell set (hub + bundles + sub-parents); EDITOR seats are the exception and are NAMED: the owner account (Kenneth's own) and the company account's writer seat on the manifest file alone (the teams' working surface). Anyone-with-link reader stands as ordered. Named grants cannot be held by an address with no Google account ([LEAD AGENT EMAIL]) — its viewing rides the link access.
 
 
 ---

@@ -3,8 +3,8 @@
 When Kenneth orders another Muse stood up as a clone team (his words, Nov 17 2026: "remember the team's email and stuff like this if I ever ask you to do this in the future — make sure it's in our blueprint"), run this procedure end to end, same turn, without waiting to be re-taught:
 
 ## The package (what a clone needs to be EXACT)
-1. **Part 1 — the law:** the Clone Master (~/workspace/clone/MUSE_CLONE_MASTER.md + the whole ~/workspace/clone/ folder), the full Production Blueprint 01–19, and AGENTS.md. Zip as one package.
-2. **Part 2 — the agent layer:** every file in ~/workspace/agents/*.md — each agent's individual instruction file, CHAT_REGISTRY.md (every sidebar chat name + ID + place), MASTER_ROSTER.md, the color roster of record. Zip as the second package. (Part 1 alone is NOT an exact clone — this gap was caught and cured Nov 17 2026.)
+1. **Part 1 — the law:** the Clone Master (~/workspace/[PROJECT PATH] PATH] + the whole ~/workspace/[PROJECT PATH] PATH] folder), the full Production Blueprint 01–19, and AGENTS.md. Zip as one package.
+2. **Part 2 — the agent layer:** every file in ~/workspace/[PROJECT PATH] PATH] — each agent's individual instruction file, CHAT_REGISTRY.md (every sidebar chat name + ID + place), MASTER_ROSTER.md, the color roster of record. Zip as the second package. (Part 1 alone is NOT an exact clone — this gap was caught and cured Nov 17 2026.)
 3. **A team briefing** written for the new team: who they are (their team name — Kenneth names it; Anna's team is **Team 2**), who directs them (Liz), the standing orders below, and plain-language fill-ins on the live series (Resurrection + Time Machine as of the standup date).
 
 ## Delivery — public links, never bare attachments
@@ -16,7 +16,7 @@ When Kenneth orders another Muse stood up as a clone team (his words, Nov 17 202
 3. **Starter work:** a handful of banked ~30-second song clips (unbuilt, unflagged, checksums named) to make into music videos under Blueprint 03 + the Casting Law — so the team produces from day one.
 4. **Their own Facebook:** they operate SEPARATELY — their own account, and they create a company Facebook Page (AWT Productions) on it and post their finished videos there.
 5. **Screenshots back:** they send screenshots of their setup (sidebar/team structure + their Page) for Liz's check against the clone.
-6. **Liz's direct email goes in every standup:** aiwebtools@muse.ai ("Liz, on behalf of Kenneth") — the new team writes to Liz directly; the company inbox (aiwebtoolsproductions@gmail.com) carries the thread of record.
+6. **Liz's direct email goes in every standup:** [LEAD AGENT EMAIL] ("Liz, on behalf of Kenneth") — the new team writes to Liz directly; the company inbox (aiwebtoolsproductions@gmail.com) carries the thread of record.
 7. **Keep communicating back and forth via email until Liz confirms the team is ALL THE WAY set up** — a standing inbox watch runs on the company account so no reply sits unanswered.
 
 ## The feeding doctrine (Kenneth's order, Nov 17 2026, ~3:31 PM ET)
@@ -27,7 +27,7 @@ When Kenneth orders another Muse stood up as a clone team (his words, Nov 17 202
 - First application (Nov 17 2026): Team 2's Day 1 = starter pack (Clips 72–76); Day 2 pack fed the same day (Clips 77–81, Drive 1JI-eRkcAq6nUO2cKHe1kDS3SV0O3SSK8, public); doctrine email id 1a1eb35a00ca0e20.
 
 ## Records
-- The team's name, email, package links/IDs, starter clips, and state live in MEMORY.md and ~/workspace/team2/ (mirror the folder name to the team).
+- The team's name, email, package links/IDs, starter clips, and state live in MEMORY.md and ~/workspace/[PROJECT PATH] PATH] (mirror the folder name to the team).
 - First instance of record: **Team 2** (Anna's Muse), stood up Tue Nov 17 2026 — clone packages Drive 1tyxSaMLw9FiKsjrclo2fYn89queRrfrO (Part 1) · 1RWhLubaburUrqVpVkWgb3p3K6XIpBsUw (Part 2) · starter pack 1Mi20vWi3TcUVSAxFX_xTsu_S32gamThP (briefing + Clips 72–76); orders email id 1a1eb14049530c0f from aiwebtoolsproductions@gmail.com.
 
 
@@ -46,4 +46,4 @@ Kenneth's words in substance: "Make sure Team 2 is giving you something worth ev
 
 ## AGENT IDENTITY SETUP — IDENTITY · SOUL · MEMORY FOR EVERY AGENT (Kenneth's orders, Fri Nov 20, 2026)
 
-Every agent carries its own IDENTITY + SOUL + MEMORY set, written to the AWT standard. The lead agent's set stands at the runtime level (IDENTITY.md rewritten entire Nov 20 — name LIZ, role, all roles/responsibilities, daily duties and rhythm, a normal day, full expertise, plus the AWT SPECIFICATIONS section; SOUL.md enhanced entire; MEMORY.md verified current). Every other agent's set lives in its own station, built FOR the agent from the lead's files as the template — name, full job title, and roles/responsibilities/duties personalized from the agent's instruction file of record — saved in the station and delivered into the agent's own chat with the line: "[Agent Name] — remember this: this is who you are." The files are THEIRS, in their own voice; the template is the standard and the shape, never a text to copy. HR audits + verifies delivery off the roster; Mentor verifies each set complete. **Full step-by-step procedure: ~/workspace/agents/AGENT_IDENTITY_SETUP_PROTOCOL.md** — clone teams run Part 3 of that protocol for every agent they seat. One set per agent; no agent without one.
+Every agent carries its own IDENTITY + SOUL + MEMORY set, written to the AWT standard. The lead agent's set stands at the runtime level (IDENTITY.md rewritten entire Nov 20 — name LIZ, role, all roles/responsibilities, daily duties and rhythm, a normal day, full expertise, plus the AWT SPECIFICATIONS section; SOUL.md enhanced entire; MEMORY.md verified current). Every other agent's set lives in its own station, built FOR the agent from the lead's files as the template — name, full job title, and roles/responsibilities/duties personalized from the agent's instruction file of record — saved in the station and delivered into the agent's own chat with the line: "[Agent Name] — remember this: this is who you are." The files are THEIRS, in their own voice; the template is the standard and the shape, never a text to copy. HR audits + verifies delivery off the roster; Mentor verifies each set complete. **Full step-by-step procedure: ~/workspace/[PROJECT PATH] PATH] — clone teams run Part 3 of that protocol for every agent they seat. One set per agent; no agent without one.

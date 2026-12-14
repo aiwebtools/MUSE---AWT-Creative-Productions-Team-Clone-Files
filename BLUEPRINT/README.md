@@ -5,7 +5,7 @@ production lines — book writing, movie making, and music videos. It captures
 everything learned across those productions so the knowledge survives any context
 loss: the processes step by step (A through Z), the exact tools and commands, how
 things are connected, inserted, assembled, QA'd, and delivered. This folder is the
-single operating manual; the per-domain skills and `~/workspace/MASTER_CHECKLIST.md`
+single operating manual; the per-domain skills and `~/workspace/[PROJECT PATH] PATH]`
 are its companions, not replacements.
 
 **Kenneth's mastery verdict (Nov 1 2026), which sets the rigor gradient:**
@@ -13,8 +13,8 @@ music videos — **mastered**; book writing — **mastered**; movie making —
 **"you definitely need work."** Movies are the growth edge and carry the hardest
 gates in this blueprint.
 
-Local home: `~/workspace/BLUEPRINT/` · Drive mirror: folder **"Production Blueprint -
-Muse"**, id `1za8h9UPM01H2-d9r3iealoYXLSMwkxQU` (Drive root).
+Local home: `~/workspace/[PROJECT PATH] PATH]` · Drive mirror: folder **"Production Blueprint -
+Muse"**, id `[DRIVE ID]` (Drive root).
 
 ---
 
@@ -167,7 +167,7 @@ never left standing next to its correction.
   studio. → `03`, `04`
 
 ## DRIVE RECORD — "Production Blueprint - Muse"
-- Folder id: `1za8h9UPM01H2-d9r3iealoYXLSMwkxQU`
+- Folder id: `[DRIVE ID]`
 - `README.md` — id `10-25Krp_5m2w9lnG0XaqWNP_dVFJIclb`
 - `01_BOOK_WRITING_BLUEPRINT.md` — id `1DGQizaM1hboW-CULAgr45Xxeg45Hxw3N`
 - `02_MOVIE_MAKING_BLUEPRINT.md` — id `1_zUbuslReUbGgk560pqx3XNGUf_n7aCX`
@@ -186,7 +186,7 @@ and synced back via in-place update, per the Living Document Protocol.*
 Production never idles. The moment a slot or capacity frees, fill the gap immediately with the next queued item — continually, "forever and ever." A delivery is not a stopping point; it is the trigger to start the next thing. This runs inside the one-at-a-time pacing law (Blueprint crash lessons): refill instantly, launch heavy builds one at a time.
 
 ## Instruction Library & Version-Judging Law (added Nov 1 2026 — Kenneth's standing instruction)
-- Kenneth's Drive holds a folder of **1,500+ operational-instruction documents** (the brains of his custom GPTs, which are being taken away). Muse retrieves, stores verbatim local copies, and LEARNS all of them: local library at `~/workspace/drive_instructions/library/`, catalog + capability/money map + master plan at `~/workspace/drive_instructions/INVENTORY.md`.
+- Kenneth's Drive holds a folder of **1,500+ operational-instruction documents** (the brains of his custom GPTs, which are being taken away). Muse retrieves, stores verbatim local copies, and LEARNS all of them: local library at `~/workspace/[PROJECT PATH] PATH]`, catalog + capability/money map + master plan at `~/workspace/[PROJECT PATH] PATH]`.
 - **Version judging:** many sets exist in multiple versions (e.g. Book Writer ×7) of differing quality. Muse reads and compares versions within a family and designates the CANONICAL version (completeness, step specificity, built-in QA, output format) — recorded with reasons in INVENTORY.md. Superseded versions are kept, never deleted.
 - **Purpose:** every instruction set maps to a sellable product and a cash channel (KDP/Amazon, YouTube, aiwebtools.app, …). The library exists to produce tangible products and cash flow; new production lines (coloring books, children's picture books, comic books, …) launch from the canonical instructions.
 

@@ -94,7 +94,7 @@ music video / tiny movie with a door at the end (the call to action).
 
 ### 3.1 Step-by-step — video ad (follow in order, check off in STATUS.md)
 1. **Open this chapter + 05.** Create project folder:
-   `~/workspace/ads/<slug>/` with `STATUS.md` (state, brand, format, duration,
+   `~/workspace/[PROJECT PATH] PATH]<slug>/` with `STATUS.md` (state, brand, format, duration,
    concept, metaphor, next step — token economy rule).
 2. **Pick the ONE job of the ad** (pick exactly one):
    - AIWebTools: "5,400+ tools, one door" (discovery) / a flagship GPT (Book Writer, Movie Script Writer) / free-and-open ethos.
@@ -157,7 +157,7 @@ music video / tiny movie with a door at the end (the call to action).
 5. Deliver: chat + Drive + caption package.
 
 ### 3.3 Ad concepts — WORKED EXAMPLES (Kenneth approved the direction Nov 1 2026)
-Full package saved at `~/workspace/ads/ADS_PACKAGE_01.md`. The three seeds:
+Full package saved at `~/workspace/[PROJECT PATH] PATH]`. The three seeds:
 - **AD-01 "The Door of Tools" (AIWebTools, 30s, music-driven):** a chessboard
   stretches to the horizon; every square is a glowing door. A figure of light
   opens one — inside it, a book writes itself. Metaphor: every tool is a door
@@ -302,7 +302,7 @@ lesson, append it here.
 - **Generation (video/image):** Muse built-in tools, in chat. Cap: max 6
   successful video generations per agent run — plan batches ≤6. Rolling
   24h pool shared across all work — guard it, pace it.
-- **Transcription:** faster-whisper, `~/workspace/bookwriter/venv/bin/python`;
+- **Transcription:** faster-whisper, `~/workspace/[PROJECT PATH] PATH]`;
   small model + windowed slices under load; medium for gates when free.
 - **Edit/QA:** ffmpeg/ffprobe pattern library in 04 (mute, probe, contact
   sheets, bug pass with `-loop 1 -t <dur>` + `-shortest`, freezedetect,
@@ -310,7 +310,7 @@ lesson, append it here.
 - **Drive:** `/opt/hatch/bin/hatch_gws_cli drive +upload <ABS_PATH> --parent
   <FOLDER_ID> --name <NAME>`; in-place update: `drive files update --params
   '{"fileId":"<ID>"}' --json '{}' --upload <PATH>`. Blueprint folder id:
-  `1za8h9UPM01H2-d9r3iealoYXLSMwkxQU`. Size-verify every upload.
+  `[DRIVE ID]`. Size-verify every upload.
 - **TTS / audiobooks:** `/opt/hatch/bin/tts synthesize-script`; voice maps in 01.
 - **Suno:** Kenneth generates in his app (Create is Cloudflare-walled for
   the browser); Muse harvests from his Library. Verify every download is
@@ -318,7 +318,7 @@ lesson, append it here.
 - **Flow/Veo:** fallback only; balance unverified live (~125 est., resets
   Nov 27 2026); cheapest model, one model + 16:9 throughout.
 - **Social:** YouTube = the ONE channel @AIWEBTOOLS-MTVai (Studio route);
-  TikTok = @kennethbastian869, Muse-managed; Facebook = browser route
+  TikTok = @[OWNER TIKTOK HANDLE], Muse-managed; Facebook = browser route
   (connector ineligible), once per surface, never repeat his posts.
 
 ## PART 8 — THE STELLAR GATE (sign-off, every production)

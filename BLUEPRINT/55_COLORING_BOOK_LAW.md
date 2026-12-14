@@ -32,7 +32,7 @@
 
 **Article 12 — Stellar Standard and the final look.** Consistent style across every page, zero drift. The finished PDF is reviewed page by page before delivery; fixable imperfections are fixed without asking. *(Source: coloring_book SKILL.md, Kenneth's standing overlays, Nov 1 2026.)*
 
-**Article 13 — The book's file home.** Each book's files — outline, PNGs, PDF, STATUS.md — are kept together in its own folder under `~/workspace/coloringbook/<book-slug>/`. *(Source: coloring_book SKILL.md, Kenneth's standing overlays, Nov 1 2026.)*
+**Article 13 — The book's file home.** Each book's files — outline, PNGs, PDF, STATUS.md — are kept together in its own folder under `~/workspace/[PROJECT PATH] PATH]<book-slug>/`. *(Source: coloring_book SKILL.md, Kenneth's standing overlays, Nov 1 2026.)*
 
 **Article 14 — Delivery.** The finished PDF is delivered in chat AND in Google Drive (Books - Muse category, own project subfolder, "- Muse" file names), plus a KDP packet like his other books. *(Source: coloring_book SKILL.md, Kenneth's standing overlays, Nov 1 2026; Blueprint 01: "Both lines close like every book: Stellar Standard + final-look pass, delivery chat + Drive (Books - Muse, own subfolder), KDP packet.")*
 
@@ -68,7 +68,7 @@
 
 **Article 27 — Set 9: the first companion born to the standard (Block 129).** Companion #55 "Chasing the Harmony Coloring Book" PASSED its cover proof on its filed bytes (record md5 94362587…), both commissioned seats verified — the first companion born to the gate's front standard — and boarded the click row on the PASS, subject to the back-byline observation closed by Article 21's ruling. *(Source: MEMORY daily record, 2026-11-17.md — Set 9, Block 129 PASS, Wed Nov 18 2026; 2026-11-18.md — Block 129 closed + back-byline ruled.)*
 
-**Article 28 — Tranche 7: the companion census proofed.** The Cover Proof Gate's Tranche 7 commissioned proofs for the coloring companions of the thirteen open parents. The companion census at Keymaker's desk: ~53 companion folders stand under ~/workspace/coloringbook/; only #54 + #55 carried proof records before this tranche — the rest were filed pre-gate. *(Source: MEMORY daily record, 2026-11-18.md — "COVER PROOF TRANCHE 7 COMMISSIONED (Wed Nov 18 2026, ~7:45 AM ET, Keymaker to Parcel).")*
+**Article 28 — Tranche 7: the companion census proofed.** The Cover Proof Gate's Tranche 7 commissioned proofs for the coloring companions of the thirteen open parents. The companion census at Keymaker's desk: ~53 companion folders stand under ~/workspace/[PROJECT PATH] PATH] only #54 + #55 carried proof records before this tranche — the rest were filed pre-gate. *(Source: MEMORY daily record, 2026-11-18.md — "COVER PROOF TRANCHE 7 COMMISSIONED (Wed Nov 18 2026, ~7:45 AM ET, Keymaker to Parcel).")*
 
 ## VI. THE WIDER FLOOR
 

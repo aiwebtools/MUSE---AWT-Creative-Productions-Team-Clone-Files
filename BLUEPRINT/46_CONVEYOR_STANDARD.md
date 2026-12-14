@@ -20,7 +20,7 @@ Johnny's pens write whole books beginning to end in one continuous run and hand 
 ## THE SAFEGUARDS — NO WORK LOST WHEN SHIT FAILS (Kenneth's order, this act)
 1. **CHECKPOINT BEFORE THE EXPENSIVE PHASE.** STATUS.md + transcript/outline + source files hit disk BEFORE drafting/rendering runs. A dead seat's replacement resumes from files, never from scratch.
 2. **FINISHED = MIRRORED.** Every finished manuscript/video/master is uploaded to its Drive home the same turn it finishes (Drive is home; local disk is a workbench, ceiling 83%). A finish that exists only locally is not finished.
-3. **BACKUP ON TROUBLE.** When crashes or stalls hit a batch, snapshot every in-flight project folder to ~/workspace/backups/<batch>_<date>/ and push the resumability layer (outlines, transcripts, scripts, logs) to the category Drive folder — the Oct 31 standing form.
+3. **BACKUP ON TROUBLE.** When crashes or stalls hit a batch, snapshot every in-flight project folder to ~/workspace/[PROJECT PATH] PATH]<batch>_<date>/ and push the resumability layer (outlines, transcripts, scripts, logs) to the category Drive folder — the Oct 31 standing form.
 4. **SKIP-IF-EXISTS.** Every build/render script skips work already on disk; a restart never re-burns finished units.
 5. **SINGLE-WRITER MASTERS.** Shared master files (Clone Master, Blueprint, Register) are edited by one hand at a time, checksum-checked before writing (the Nov 27 collision rule).
 6. **THE MIRROR LAW STANDS.** Memory copy and Drive copy of every master are the same, updated in the same motion; the 5 AM currency run verifies by checksum.
@@ -29,7 +29,7 @@ Johnny's pens write whole books beginning to end in one continuous run and hand 
 All work product lives in the cloud: Google Drive is the home of record for every finished item and every master (the standing storage law); the local disk is a workbench only, ceiling 83%. Desks build locally and mirror to Drive the same turn — a finish that exists only on one machine is a loss waiting to happen, and under the safeguards above it does not count as finished.
 
 ## EVERYBODY HAS THEIR OWN TYPING SPACE (Kenneth's order, Nov 29 2026, ~4:58 PM ET)
-Every desk writes in its OWN named workspace and nowhere else: each pen in its own bookwriter folder, each of the 60 trio authors in its own desk folder under ~/workspace/trio_system/, each production in its own project folder with its own STATUS.md. Nobody types in another desk's space. One writer per space, one space per writer — that is what makes parallel pens collision-free, the checkpoint safeguard real, and every desk's output countable by name.
+Every desk writes in its OWN named workspace and nowhere else: each pen in its own bookwriter folder, each of the 60 trio authors in its own desk folder under ~/workspace/[PROJECT PATH] PATH] each production in its own project folder with its own STATUS.md. Nobody types in another desk's space. One writer per space, one space per writer — that is what makes parallel pens collision-free, the checkpoint safeguard real, and every desk's output countable by name.
 
 ## THE MEASURE
 Blueprint 45's math judges this protocol: required rates on every item, finishes/day per line counted against the tally-with-proof, the slowest seat named at every floor check. Johnny's line is the pace proof: 16 books in 4 hours is what parallel pens + whole-book runs + no serial gates produce. Team 1 runs that form from tonight.
