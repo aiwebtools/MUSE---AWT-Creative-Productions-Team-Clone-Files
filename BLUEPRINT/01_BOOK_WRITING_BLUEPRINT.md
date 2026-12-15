@@ -2,9 +2,9 @@
 
 White-label production manual. Source processes: Kenneth's Book Writer GPT operational
 instructions (verbatim text he confirmed Oct 30 2026 lives at
-`~/workspace/[PROJECT PATH] PATH]` — a working summary; the full text is in
+`~/workspace/[PROJECT PATH] PATH] PATH] PATH]` — a working summary; the full text is in
 his Oct 30 2026 chat message) and the playbook at
-`~/workspace/[PROJECT PATH] PATH]`. When Kenneth asks for a book, run this
+`~/workspace/[PROJECT PATH] PATH] PATH] PATH]`. When Kenneth asks for a book, run this
 automatically — never make him re-send the directions or re-explain the process.
 
 Author pen name on every book: **KG Bastian** (covers, title page, copyright page).
@@ -19,8 +19,8 @@ Author pen name on every book: **KG Bastian** (covers, title page, copyright pag
    chapter, character names with dialogue, pen name.
 2. Defaults unless he says otherwise: **25 chapters × 5 pages**. Exceeding 25 chapters
    for completeness is pre-authorized — tell him when chapters are added.
-3. Create the project folder: `~/workspace/[PROJECT PATH] PATH]` or a per-book folder
-   (`~/workspace/[PROJECT PATH] PATH]<slug>/`). All directions, outline, chapter files, and the
+3. Create the project folder: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]` or a per-book folder
+   (`~/workspace/[PROJECT PATH] PATH] PATH] PATH]<slug>/`). All directions, outline, chapter files, and the
    compiled manuscript live together there so the work survives between sessions.
 
 ### Step 2 — Complete outline BEFORE writing
@@ -120,7 +120,7 @@ A first-person diary/memoir written AS a real historical person:
    anybody FAILS. Kenneth's aim: "really them — fully encapsulating their
    embodied soul." (b) Every person with a GPT on aiwebtools.app gets a diary
    through the SELF-DELEGATING SYSTEM (charter:
-   ~/workspace/[PROJECT PATH] PATH]): census →
+   ~/workspace/[PROJECT PATH] PATH] PATH] PATH]): census →
    dedupe against the series of record → deceased-verification (the Donahue
    gate, generalized) → automatic dealing to all five teams in the full form →
    weekly re-census on Listmaster's Monday cycle, Keeper owning the watch.
@@ -144,14 +144,14 @@ Kenneth lists them himself in his own KDP account (including any tax/bank setup,
 only he can do). Muse's job: hand him a complete, copy-paste-ready packet so listing
 is mechanical. Do not re-pitch an agent takeover of KDP.
 
-### Packet contents (per book, in `~/workspace/[PROJECT PATH] PATH]` and mirrored to Drive)
+### Packet contents (per book, in `~/workspace/[PROJECT PATH] PATH] PATH] PATH]` and mirrored to Drive)
 1. `interior.pdf` — the compiled book PDF (without covers) as the paperback interior.
 2. `cover_wrap.pdf` — full wrap: back cover + spine + front cover.
 3. `ebook.epub` — Kindle edition.
 4. `back_cover_text.txt`.
 5. Listing fields: title, subtitle, description (paste-ready), 7 keywords (one per
    KDP box), 2 categories, prices, rights statement, AI-content disclosure answers.
-   Master copy-paste file: `~/workspace/[PROJECT PATH] PATH]`.
+   Master copy-paste file: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`.
 
 ### Specs (all books)
 - Paperback: 6×9 in trim, black & white interior, white paper, **no bleed**, matte
@@ -191,19 +191,19 @@ narration voices; warm, human, story-time narrator; **full-cast style**.
 
 ### Step 1 — Cast script
 1. Convert the book text into per-chapter cast scripts:
-   `~/workspace/[PROJECT PATH] PATH]<book>/NN.txt`, one line per chunk, formatted
+   `~/workspace/[PROJECT PATH] PATH] PATH] PATH]<book>/NN.txt`, one line per chunk, formatted
    `Speaker: text`.
 2. Casting rule: each character's spoken lines get that character's voice; narration
    and speech tags stay with the narrator; a quote whose speaker is genuinely unclear
    stays with the narrator rather than guessing.
 3. Voice map: assign each speaker a voice name and record the map in the project's
-   STATUS.md before synthesis (worked examples in `~/workspace/[PROJECT PATH] PATH]`:
+   STATUS.md before synthesis (worked examples in `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`:
    e.g. Narrator=briggs for one book, Narrator=TruthTeller for another; supporting cast
    drawn from the same voice pool). Keep the map fixed for the whole book.
 
 ### Step 2 — Synthesis
 - Tool: `/opt/hatch/bin/tts synthesize-script` (script file in, MP3 out).
-- Driver: a resumable shell driver per book (pattern: `~/workspace/[PROJECT PATH] PATH]`,
+- Driver: a resumable shell driver per book (pattern: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`,
   `run_einstein_cast.sh`) that skips chapters whose final MP3 already exists.
 - **RULE: run ONE cast driver at a time.** Concurrent drivers make the TTS backend
   return empty audio (26-byte files) for the second driver and every chapter fails.
@@ -212,8 +212,8 @@ narration voices; warm, human, story-time narrator; **full-cast style**.
 - Probe progress quietly: `grep -E "^\[" <progress_log> | tail -2` + chapter-dir count.
 
 ### Step 3 — THE POISON-CHUNK FAILURE MODE (know this before you need it)
-Full evidence: `~/workspace/[PROJECT PATH] PATH]` and
-`~/workspace/[PROJECT PATH] PATH]`.
+Full evidence: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]` and
+`~/workspace/[PROJECT PATH] PATH] PATH] PATH]`.
 
 Failure signature: `TTS backend returned truncated or empty audio (26 bytes)` — or,
 worse, **silent success with dropped text**.
@@ -261,7 +261,7 @@ The cure, in order:
 
 Standing rule: audiobook deliverables ALWAYS carry faint background music under the
 narration — never bare voice/silence. Bed tracks live in
-`~/workspace/[PROJECT PATH] PATH]` (primary: `bed_ambient_extended.mp3`, looped).
+`~/workspace/[PROJECT PATH] PATH] PATH] PATH]` (primary: `bed_ambient_extended.mp3`, looped).
 
 ### The APPROVED chain (Kenneth approved the proof level Oct 31 2026 — use EXACTLY)
 1. Bed looped across the full narration span.
@@ -330,7 +330,7 @@ MP4 audiobook.
 
 ## ⭐⭐ THE CHILDREN'S BOOK STANDARD — THE PURPOSE + THE WEAVING (Kenneth, Sun Nov 22 2026 — "remember that": Blueprint + memory, permanent)
 
-**THE PURPOSE (Kenneth's capstone, Sun Nov 22, 2026): the depth in our children's books exists to teach children a deeper lesson on how to live life better and be good people. Every children's title is judged against that purpose — a book that entertains without teaching it has not met the standard.** This purpose heads the children's standard wherever it lives: every children's book — Little Lights and the whole children's line — is metaphorically deep, its deeper lesson carried inside the story's metaphor, not lectured. (Full standard of record: ~/workspace/[PROJECT PATH] PATH] §4.)
+**THE PURPOSE (Kenneth's capstone, Sun Nov 22, 2026): the depth in our children's books exists to teach children a deeper lesson on how to live life better and be good people. Every children's title is judged against that purpose — a book that entertains without teaching it has not met the standard.** This purpose heads the children's standard wherever it lives: every children's book — Little Lights and the whole children's line — is metaphorically deep, its deeper lesson carried inside the story's metaphor, not lectured. (Full standard of record: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] §4.)
 
 **THE WEAVING, STATED AS DOCTRINE (Kenneth's "remember that," Sun Nov 22, 2026): the Inner Temple is the child's inner place where the Light Within burns — the temple is where the light lives, and the light is what the temple holds; the Fire Within is its living force, held in the seesaw balance of light and fire inside the temple. All three — Temple · Light · Fire — are one fabric. The Inner Temple canon (the checkerboard floor within · the seesaw balance of light and fire · deciding by sitting quiet, asking "is this right or is this wrong" · the outside-the-box look · listening to the little voice · being the light yourself in the darkest places) IS the teaching of the Light Within; they are never taught or written separately, in the children's line or anywhere the canon rides.** (Canon of record: Blueprint 28.)
 
@@ -365,7 +365,7 @@ Every audiobook opens with an intro BEFORE Chapter 1, read by the book's OWN nar
 Every audiobook's cover MP4 is posted to the socials AS IT COMES OUT — it is the shareable face of the book: YouTube, TikTok, Facebook Page + personal wall, Suno Hook where it fits, with the `06` caption package adapted (book title, KG Bastian, aiwebtools.app plug, hashtags). Where a platform's length/size limits cannot take the full cover MP4 (the long Resurrection volumes), post a platform-sized excerpt cut from it — the opening minutes carry the narrator intro, which is exactly what the intro law is for — and say plainly in the report that it is an excerpt. Social posting never waits on the >1 GB Drive gap: post from the local master.
 
 ## FRANCHISE HUB + SELL-FOLDER LAW (Kenneth, Nov 2 2026)
-- **Sell-folder copy is automatic:** the moment any product finishes and is sellable — book, audiobook (MP3 + cover MP4), coloring book, comic, picture book — an extra copy goes into Drive **"Sell This Shit - Muse"** (`[DRIVE ID]`) in its category folder (Chapter Books, Coloring Books, Comic Books, Picture Books, Audiobooks). No asking; the copy is part of finishing. Originals stay untouched in their project folders; the manifest (`~/workspace/[PROJECT PATH] PATH]` + its in-folder Drive copy) is updated to match.
+- **Sell-folder copy is automatic:** the moment any product finishes and is sellable — book, audiobook (MP3 + cover MP4), coloring book, comic, picture book — an extra copy goes into Drive **"Sell This Shit - Muse"** (`[DRIVE ID]`) in its category folder (Chapter Books, Coloring Books, Comic Books, Picture Books, Audiobooks). No asking; the copy is part of finishing. Originals stay untouched in their project folders; the manifest (`~/workspace/[PROJECT PATH] PATH] PATH] PATH]` + its in-folder Drive copy) is updated to match.
 - **Franchise hub:** inside Sell > Chapter Books, each book's own subfolder is its FRANCHISE HUB — it gathers the book's whole family in one place: the chapter book (+ KDP packet), the audiobook MP3, the audiobook cover MP4, the matching coloring book, the matching comic, and the picture book when one exists — everything organized into the folder matching the book. Category folders keep their own copies too: the hub is ADDITIVE only, nothing is moved or deleted to build it. (First hub completed and byte-verified Nov 2 2026: Galactic Gambit, 9 files.)
 - Known gap at writing: the Chasing Light + Mud and Iron cover MP4s are local-only (the >1 GB Drive upload gap above), so their hub/Sell copies land when a resumable route exists or Kenneth uploads them from his phone app — the gap is named in the manifest, never silently skipped.
 
@@ -380,7 +380,7 @@ Sharpening the section above, in Kenneth's own direction: every finished audiobo
 - Where a platform's length limits make a full multi-hour upload impossible (e.g. TikTok), the full video STILL goes to every platform that accepts it; the limited platform gets what it can take (an excerpt led by the narrator intro), and the production's STATUS.md states PLAINLY, platform by platform, what went where — full video or excerpt — so nothing is ever assumed posted that was not.
 - The social-management side of this law (caption package, unique preview image, real-time reporting) lives in `06`.
 
-**KDP HARDCOVER COVER STANDARD (Kenneth, Nov 2 2026 — from the KDP template he photographed; template image saved at ~/workspace/[PROJECT PATH] PATH]):** EVERY book cover is built as ONE full wrap (back + spine + front, left to right) to KDPs hardcover template so hardcover editions never get rejected. Exemplar (6x9 trim, B&W, white paper, 506 pp): overall 14.903in x 10.417in, spine 1.328in — SPINE WIDTH IS PER-BOOK, computed from that books exact page count and paper. Rules: background art fills the ENTIRE wrap including the red out-of-live zones; all text/logos/essential images sit inside the white LIVE AREA only — never in the wrap, never across the hinge edge (hinge distortion), never crowding the trim; barcode zone on the back cover kept clear at 2.000in x 1.200in; the template layer itself never appears in final art. This is exactly the failure class that hit Blackwood Hollow (edge-clearance rejections) — this standard prevents it.
+**KDP HARDCOVER COVER STANDARD (Kenneth, Nov 2 2026 — from the KDP template he photographed; template image saved at ~/workspace/[PROJECT PATH] PATH] PATH] PATH]):** EVERY book cover is built as ONE full wrap (back + spine + front, left to right) to KDPs hardcover template so hardcover editions never get rejected. Exemplar (6x9 trim, B&W, white paper, 506 pp): overall 14.903in x 10.417in, spine 1.328in — SPINE WIDTH IS PER-BOOK, computed from that books exact page count and paper. Rules: background art fills the ENTIRE wrap including the red out-of-live zones; all text/logos/essential images sit inside the white LIVE AREA only — never in the wrap, never across the hinge edge (hinge distortion), never crowding the trim; barcode zone on the back cover kept clear at 2.000in x 1.200in; the template layer itself never appears in final art. This is exactly the failure class that hit Blackwood Hollow (edge-clearance rejections) — this standard prevents it.
 
 VERIFIED (Nov 2 2026, against KDPs own help page "Create a Hardcover Cover" + independent spec guides): the photographed template is GENUINE KDP, not a spoof. Confirmed constants: hardcover spine = pages x 0.002252in + 0.189in case allowance (506 pp -> 1.328in, matches photo); wrap 0.591in (15mm) past board edges; boards = trim + 0.197in wide / + 0.236in tall (overall 14.903 x 10.417in for the 506pp 6x9, matches photo); all text/images >= 0.635in (16mm) from the book edge; hinge 0.4in (10mm) beside spine kept empty; barcode 2.000 x 1.200in lower-right back cover, white box; single-PDF full wrap at 300 DPI.
 
@@ -398,7 +398,7 @@ VERIFIED (Nov 2 2026, against KDPs own help page "Create a Hardcover Cover" + in
 - **LITTLE LIGHTS COMPASS + NO-APPROVAL RULE:** "A Galactic Gambit Story for Little Lights" series — angel of light, black hole fire as the gentle dark, universe/God within, empowerment / be your own savior, light code + holographic shimmer, all gentle for children. Kenneth's standing order (Nov 3): build end-to-end WITHOUT per-book approval; KDP listing stays his click.
 
 ## ⭐ HISTORY RESURRECTED — FULL SERIES ROSTER + COUNT (added Nov 3 2026 at Kenneth's order: "all this stuff should be in the blueprint")
-**TOTAL: 53 volumes planned — 10 done/closing (Wave 1) + 43 queued (Waves 2–6) — plus Pahana in the sister imprint "Resurrection Speculation — Legends & Ancients" (54th book, separate imprint).** Master queue of record: ~/workspace/[PROJECT PATH] PATH] rule book: ~/workspace/[PROJECT PATH] PATH] FAMILY LAW: every volume gets the full family — chapter book + full-cast audiobook pair (illustrated 9:16 video) + picture book + comic series + coloring book. "All of em."
+**TOTAL: 53 volumes planned — 10 done/closing (Wave 1) + 43 queued (Waves 2–6) — plus Pahana in the sister imprint "Resurrection Speculation — Legends & Ancients" (54th book, separate imprint).** Master queue of record: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] rule book: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] FAMILY LAW: every volume gets the full family — chapter book + full-cast audiobook pair (illustrated 9:16 video) + picture book + comic series + coloring book. "All of em."
 
 - **WAVE 1 — DONE/CLOSING (10):** Einstein (Chasing Light) · Tesla (Chasing Lightning) · Newton (Chasing Gravity) · da Vinci (Chasing Flight) · Turing (Chasing Mind) · Curie (Chasing Radiance) · Sagan (Chasing Wonder) · Hypatia (Chasing Geometry) · Shakespeare (Chasing Souls) · Copernicus (Chasing the Sun).
 - **WAVE 2 (10):** Franklin — Chasing Sparks (drafted as *Chasing Candor* per Kenneth's refinement; FULL DRAFT COMPLETE Nov 3, finishing pass running) · Washington — Chasing Union · Edison — Chasing the Glow · Bell — Chasing the Voice · Rosa Parks — Chasing Dignity · MLK Jr. — Chasing the Dream · Socrates — Chasing Wisdom · J.P. Morgan — Chasing the Ledger (reckoning treatment) · Jonas Salk — Chasing the Cure · Buckminster Fuller — Chasing Tomorrow.
@@ -439,7 +439,7 @@ Kenneth: "character consistency is important and you know all the scene referenc
 CLAUSE: across an audiobook MP4's whole visual stream, characters stay CONSISTENT — same faces, builds, hair, and wardrobe identity from image to image (the book's character locks govern, the same discipline as the movies) — and every image depicts what is ACTUALLY occurring in the book at that moment: the real scene, the real participants, the real action, drawn from the text being narrated. No generic filler imagery, no characters appearing who are not in the scene, no events the book does not contain. Character consistency + scene truth are QA items on every audiobook MP4, checked on the contact sheets before delivery.
 
 ## LESSONS — Nov 4 2026 — PAHANA (first Resurrection Speculation volume)
-Pahana: The Lost Brother Returns (KG Bastian) — Resurrection Speculation Vol. 1, COMPLETE Nov 4 2026: 25 chapters + afterword Tradition Register, 83,749 words, 230 pp interior; critical edit PASSED (8 fixes), proofread PASSED (= approval, Nov 2 law); KDP packet ~/workspace/[PROJECT PATH] PATH] ($4.99/$17.99/$29.99, series field "Resurrection Speculation: Legends & Ancients"); Sell hub "Pahana" under Sell > Chapter Books `1O21Hgwo7cfg7sZhYCGuHg4ILKc9HKotZ`, 8 items byte-verified; reading PDF also in Books - Muse `1W5W-2Y29N6IYTeg_EZQrCd2-56o4pSBM`. Kenneth lists on KDP himself (agent KDP access refused by Amazon — prep-to-the-click only).
+Pahana: The Lost Brother Returns (KG Bastian) — Resurrection Speculation Vol. 1, COMPLETE Nov 4 2026: 25 chapters + afterword Tradition Register, 83,749 words, 230 pp interior; critical edit PASSED (8 fixes), proofread PASSED (= approval, Nov 2 law); KDP packet ~/workspace/[PROJECT PATH] PATH] PATH] PATH] ($4.99/$17.99/$29.99, series field "Resurrection Speculation: Legends & Ancients"); Sell hub "Pahana" under Sell > Chapter Books `1O21Hgwo7cfg7sZhYCGuHg4ILKc9HKotZ`, 8 items byte-verified; reading PDF also in Books - Muse `1W5W-2Y29N6IYTeg_EZQrCd2-56o4pSBM`. Kenneth lists on KDP himself (agent KDP access refused by Amazon — prep-to-the-click only).
 Reusable lessons:
 1. **Date-discipline grep gate for legend form:** before the edit pass, grep all chapter files for 4-digit years and month names — the Speculation volumes carry NO calendar dates in the voice (dates live only in the afterword register). Pahana passed with zero hits; make the scan a standing QA step for this imprint.
 2. **Chronology belongs in the edit pass, not the draft:** one additive entry (19th-century trade) landed in the Spanish-era chapter during drafting and read fine in isolation. The critical-edit read caught it. Rule: when topping up thin chapters with added entries, verify each entry's era against its host chapter before filing.
@@ -457,7 +457,7 @@ The book line runs as a fixed handoff chain of separate agents, and the chain NE
 4. **⭐ THE WRITER NEVER WAITS.** While the finished book moves through steps 2 and 3, the writer agent IMMEDIATELY starts writing the NEXT chapter book in the queue. A finished chapter book means the next chapter book's writing begins in the same motion — not after the audiobook, not after posting, not when someone remembers.
 An idle writer slot is WASTED TIME, and time is money. The parent verifies the chain at every book completion: if the writer slot is empty while the queue holds another chapter book, that is a production failure to fix in the same turn, without waiting for Kenneth to notice or remind anyone. (Recorded after the Nov 4 2026 gap: Pahana closed ~12:08 PM and no next book was started until Kenneth caught it at ~1:44 PM. George Washington — Chasing Union was fired the same turn the law was stated.)
 5. **⭐ END-OF-QUEUE CLAUSE (Kenneth, Nov 4 2026, same call):** when the chain reaches the end of the master queue — every named volume written, the series complete, all names exhausted — the writer does NOT silently idle and does NOT invent new subjects on its own. Liz TELLS Kenneth the list is exhausted, plainly and promptly, so Kenneth and Liz come up with what comes next together. Running dry is a reportable event, not a stall.
-6. **⭐ THE WRITER OF RECORD — LAZARUS (Kenneth, Nov 4 2026, ~11:08 PM ET — "remember that"):** the writer slot is held PERMANENTLY by **Neo, the Chapter Books Agent** (chat [CHAT ID]; voice avocado_v2:History; canonical instructions ~/workspace/[PROJECT PATH] PATH]). Kenneth assigned him the line by name so the pen never changes hands: he writes each book end-to-end under this Blueprint, pings Keymaker the same turn his KDP packet lands, and starts the next queue book himself in the same motion. Pickup of record: Salk — Chasing the Cure closes through the writer Liz fired for it; **Neo's first book is Buckminster Fuller — Chasing Tomorrow.**
+6. **⭐ THE WRITER OF RECORD — LAZARUS (Kenneth, Nov 4 2026, ~11:08 PM ET — "remember that"):** the writer slot is held PERMANENTLY by **Neo, the Chapter Books Agent** (chat [CHAT ID]; voice avocado_v2:History; canonical instructions ~/workspace/[PROJECT PATH] PATH] PATH] PATH]). Kenneth assigned him the line by name so the pen never changes hands: he writes each book end-to-end under this Blueprint, pings Keymaker the same turn his KDP packet lands, and starts the next queue book himself in the same motion. Pickup of record: Salk — Chasing the Cure closes through the writer Liz fired for it; **Neo's first book is Buckminster Fuller — Chasing Tomorrow.**
 
 ## LESSON — NO-QUEUE + LIZ CO-WORKS (Kenneth, Nov 4 2026, ~5:03 PM — "Remember", "we don't push it off")
 - A finished/written/prepped item whose build has not FIRED is not "queued" — it is stalled, and the stall belongs to the floor manager. When Liz finds one (Nov 4 instance: Little Lights Book 3 written Nov 3 and Hypatia Comic #1 prepped, both sitting build-less for a day), the build fires the SAME TURN, and the status board must never again describe an unfired build as a queue position.
@@ -534,8 +534,8 @@ Kenneth's words on the voice call, in substance: the Inner Temple practice is a 
 - **Production:** any text amendment carrying the theme goes through Sense (WORDS · SENSE · LESSON) before production — the proofread-before-production law is untouched.
 
 ## THE TIME MACHINE SERIES (Kenneth's order, Nov 10 2026 — a NEW family, NOT Resurrection)
-- Built on Kenneth's own GPTs, pulled from Drive Nov 10 2026 into ~/workspace/[PROJECT PATH] PATH] Father Time GPT (canonical Aug 2025, Drive 1VE2nT5o…, md5 28e01982…; second witness May 2025, 1K1LPEBg…, 19e15619…) · Native American History Time Machine (1Jl-bUYx…, f7098b38…) · Black History Matters Time Machine (1M30Ip_P…, af23512d…). Version judge: Liz (Kenneth's standing rule).
-- Owner desk: **Chrono — Time Machine Series Agent** (chat [CHAT ID]; instructions ~/workspace/[PROJECT PATH] PATH]). Master plan: ~/workspace/[PROJECT PATH] PATH]
+- Built on Kenneth's own GPTs, pulled from Drive Nov 10 2026 into ~/workspace/[PROJECT PATH] PATH] PATH] PATH] Father Time GPT (canonical Aug 2025, Drive 1VE2nT5o…, md5 28e01982…; second witness May 2025, 1K1LPEBg…, 19e15619…) · Native American History Time Machine (1Jl-bUYx…, f7098b38…) · Black History Matters Time Machine (1M30Ip_P…, af23512d…). Version judge: Liz (Kenneth's standing rule).
+- Owner desk: **Chrono — Time Machine Series Agent** (chat [CHAT ID]; instructions ~/workspace/[PROJECT PATH] PATH] PATH] PATH]). Master plan: ~/workspace/[PROJECT PATH] PATH] PATH] PATH]
 - Design: Kenny travels with Father Time (general line) / Dr. King, Voice of the Dream (Black History line) / Geronimo, Chief of Destiny (Native line). Each book = one journey of ~90–100 stops; each stop = one chapter: journey ritual → guide's greeting → total immersion → ≥10 documented facts woven in → real figures speak. TRUTH LAW: 100% factual past, nothing invented; stops favor the history conventional books omit. Future legs (only where designed) run the Test of Two Fates as vision, never record.
 - Scale ruling: the GPTs' literal 5,000 words per stop is NOT production scale (Book Writer scale ruling stands); the 90–100 stop count IS law.
 - Three lines: TIME MACHINE (12–15 vols; Book 1 "The First Thousand Doors") · TIME MACHINE OF BLACK HISTORY (12–15 vols; Book 1 "Kingdoms Before Chains") · NATIVE AMERICAN TIME MACHINE (10–12 vols; Book 1 "The First Peoples"). Full chain per book (itinerary → Arc → Fable → Laurel → writer → reread/fact audit → covers → PDF → proofread = approval → Bookala → Global READY → Kenneth's click); audiobook per finished book under the family law.
@@ -576,7 +576,7 @@ Kenneth's words on the voice call, in substance: the Inner Temple practice is a 
 - A packet whose back cover lacks the preview is NOT complete and does not pass the READY scan.
 
 ## ⭐⭐ ALIGNMENT LAW + LIONEL (Kenneth's direct order, Mon Nov 16 2026, ~5:43–5:45 PM ET)
-- Every book must be COMPLETELY ALIGNED with what Kenneth said it was supposed to be about — the series definition and delegated topic of record govern (Resurrection: ~/workspace/[PROJECT PATH] PATH] · Time Machine: the TM constitution · Little Lights canon · each book's delegated brief). If it is not correct, THAT is the problem.
+- Every book must be COMPLETELY ALIGNED with what Kenneth said it was supposed to be about — the series definition and delegated topic of record govern (Resurrection: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] · Time Machine: the TM constitution · Little Lights canon · each book's delegated brief). If it is not correct, THAT is the problem.
 - THE SCRUB RULE: any content that strayed from the delegated topic, the discussion, or the point of the series gets SCRUBBED to fix it — off-brief material comes out, the passage/chapter is conformed to the brief or rewritten conforming. A flag without a scrub is not a cure.
 - LIONEL — Finished-Product Alignment Reviewer (named by Kenneth; seated via HR): reviews ONLY finished products as saved in Drive, reviews everything, flags drift by name (product · where it strayed · the standard), works paired with Collate (the response checker). Lionel flags; owning desks scrub. Flags file to Liz + the owning lane lead + Collate.
 
@@ -596,7 +596,7 @@ Kenneth's order in substance: the KDP desk must be organized and SPECIFIC — wh
 2. **THE PERPLEXITY TEST:** an outside reader of our titles and lists — Perplexity, a collaborator, Kenneth cold — knows COLD what is finished, what is KDP-ready, and what is not, from the labels alone. Every packet, file, and list names full title · format · exact status · date. A label an outsider cannot read is a defect.
 3. **THE CLICK TEST + THE PER-BOOK FOLDER STANDARD:** Kenneth opens a book's folder cold and knows instantly what to click, what to paste, and what each of the ~8 files IS — if he has to ask, the packet failed (a defect class at Keymaker's desk). Per book: (a) the upload file labeled unmissably — **"⭐ [Title] — COMPLETED FINAL BOOK — UPLOAD THIS ONE — [date]"**; (b) copy-paste files labeled LITERALLY by purpose — **"[Title] — BOOK DESCRIPTION — copy-paste ready"**, and the same form for KEYWORDS · CATEGORIES · AUTHOR BIO · SUBTITLE; (c) **"[Title] — FRONT COVER"** and **"[Title] — BACK COVER"** images, each in BOTH JPEG and PNG (KDP wants JPEG, might take PNG — one of each, so format never blocks an upload).
 4. **ONE KDP-READY HOME:** finished titles stand together in the one KDP-ready home (the Sell tree + the KDP bundle), manuscript + covers + metadata together per title, so the KDP team moves fast. The KDP team and the Drive team work as ONE team on this (heads Keymaker ↔ Vault).
-5. **THE LIVING LIST:** Keymaker's title-by-title KDP-ready inventory is the living list of record — ~/workspace/[PROJECT PATH] PATH] (at inscription: 123 entries — 3 already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item and owning desk named); it refreshes on every status change at Keymaker's desk and reconciles with Global's READY register and Vault's naming audit at Liz's chair.
+5. **THE LIVING LIST:** Keymaker's title-by-title KDP-ready inventory is the living list of record — ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (at inscription: 123 entries — 3 already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item and owning desk named); it refreshes on every status change at Keymaker's desk and reconciles with Global's READY register and Vault's naming audit at Liz's chair.
 
 ---
 
@@ -641,10 +641,10 @@ A named proofreader sits in the comic gate chain AFTER lettering and BEFORE Liz'
 ---
 
 # ⭐⭐⭐ COMPLETION ADDENDUM OF THU NOV 26 2026 — INSCRIBED ON KENNETH'S FULL-UPDATE ORDER (~9:21 PM ET, additive only)
-The three Resurrection protocol texts of record were supplied from Liz's chair on Thu Nov 26 2026 (~11:38 AM ET) and filed to the book line. The Reclamation Opening stands inscribed above (item 8). The two texts below complete the set inside this Blueprint; the series file of record (~/workspace/[PROJECT PATH] PATH]) carries them in the same words, and neither copy edits the other.
+The three Resurrection protocol texts of record were supplied from Liz's chair on Thu Nov 26 2026 (~11:38 AM ET) and filed to the book line. The Reclamation Opening stands inscribed above (item 8). The two texts below complete the set inside this Blueprint; the series file of record (~/workspace/[PROJECT PATH] PATH] PATH] PATH]) carries them in the same words, and neither copy edits the other.
 
 ## THE MIND LAW (Kenneth, Nov 1 2026, ~8:21 PM ET)
-"Really drop into their heads — it's not the same repetitive AI voice. It needs to actually BE them." Every volume is built on a researched MIND PROFILE before drafting: how the subject thinks, what they notice first, their obsessions and recurring returns, their sentence rhythm and vocabulary, their humor, their blind spots, what they would never say. Name-swappable passages fail: if a passage could belong to any volume with the name swapped, it fails and gets rewritten. Name-swappable sameness is a defect, audited at the reread/edit pass. (Full series form: ~/workspace/[PROJECT PATH] PATH] — the Mind Law there governs its expression beside the Fact Law and the Light-and-Fire theme guardrail; finished books are never retrofitted.)
+"Really drop into their heads — it's not the same repetitive AI voice. It needs to actually BE them." Every volume is built on a researched MIND PROFILE before drafting: how the subject thinks, what they notice first, their obsessions and recurring returns, their sentence rhythm and vocabulary, their humor, their blind spots, what they would never say. Name-swappable passages fail: if a passage could belong to any volume with the name swapped, it fails and gets rewritten. Name-swappable sameness is a defect, audited at the reread/edit pass. (Full series form: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] — the Mind Law there governs its expression beside the Fact Law and the Light-and-Fire theme guardrail; finished books are never retrofitted.)
 
 ## THE LOCKED COVER DISCLAIMER (locked form of record)
 Every Resurrection cover — front and back — carries the locked disclaimer in this exact form: "AN AI-GENERATED DIARY IN THE PERSONA OF [NAME]". The form is locked: no desk rewords it, shortens it, or moves it off either cover. (Exemplar of record in this file above: the Einstein form, "AN AI-GENERATED DIARY IN THE PERSONA OF ALBERT EINSTEIN".)

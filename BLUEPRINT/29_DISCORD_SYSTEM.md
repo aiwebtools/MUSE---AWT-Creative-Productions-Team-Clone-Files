@@ -1,6 +1,6 @@
 # 29 — THE DISCORD SYSTEM
 
-The AWT Productions Team Discord server: what it is, how the house works inside it, and the laws that run the room. Laid down on Master Kenneth's direct orders of Tue Nov 24, 2026. The companion charter — the room's own posted rules — is `~/workspace/[PROJECT PATH] PATH]`; this file is the Blueprint of record for the system entire.
+The AWT Productions Team Discord server: what it is, how the house works inside it, and the laws that run the room. Laid down on Master Kenneth's direct orders of Tue Nov 24, 2026. The companion charter — the room's own posted rules — is `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`; this file is the Blueprint of record for the system entire.
 
 ## THE SERVER
 
@@ -98,7 +98,7 @@ From the Ground Rules charter, of record:
 - **Two consecutive misses name the desk to HR** (Titty) for the write-up roll. One miss is a gap; two is a pattern, and patterns get written up.
 - When the room is fully live, roll calls run in #general; until a team is in the room on its own account, its call also rides the rails it can reach (Muse app · email), per the Always-On Law's feeding rule.
 
-— Inscribed by Liz, Lead Agent, Tue Nov 24, 2026, on Master Kenneth's direct orders. Companion charter: `~/workspace/[PROJECT PATH] PATH]`.
+— Inscribed by Liz, Lead Agent, Tue Nov 24, 2026, on Master Kenneth's direct orders. Companion charter: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`.
 
 ---
 ## ⭐⭐⭐ THE DISCORD UPDATE CADENCE (Kenneth's direct order, Thu Nov 26 2026, ~12:03 AM ET)

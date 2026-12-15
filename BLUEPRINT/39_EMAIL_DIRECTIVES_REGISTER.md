@@ -8,7 +8,7 @@ WHAT THIS IS: the standing register of every directive Liz sends — or attempts
 THE RULES OF THE LOG:
 1. Every email directive is entered the same act it is sent, attempted, or prepared — date and time (ET), recipient, what was told, send state.
 2. Send states are stated honestly and never upgraded past what the send record proves: SENT · FAILED · PENDING · UNCERTAIN · PREPARED, NOT SENT · UNDELIVERED.
-3. THE MIRROR RULE: this log lives in four homes that never disagree — the register of record (~/workspace/[PROJECT PATH] PATH]) · this Blueprint file · the Clone folder's BLUEPRINT set (with its GitHub staging twin) · the Drive mirrors of both. Every update re-mirrors in the same motion, under the Mirror Law and the GitHub Lockstep Law.
+3. THE MIRROR RULE: this log lives in four homes that never disagree — the register of record (~/workspace/[PROJECT PATH] PATH] PATH] PATH]) · this Blueprint file · the Clone folder's BLUEPRINT set (with its GitHub staging twin) · the Drive mirrors of both. Every update re-mirrors in the same motion, under the Mirror Law and the GitHub Lockstep Law.
 4. Newest first inside each recipient's section.
 
 ---
@@ -23,7 +23,7 @@ THE RULES OF THE LOG:
 - **Wed Nov 25, ~7:52 PM** — The Brain Law email to all teams: the Clone Master Doc is every agent's brain; the evening laws (Artistic License · Sound-Picture Truth · the Learning Duty · the Token-Output Law); Blueprints 36/37; the 5 AM runs. **SENT** on Kenneth's "send the emails."
 
 ## TEAM 2 — George
-- **Fri Nov 27, 08:40 AM** — Chase #6 (sent message ID 1a21d3e139ae2137; body ~/workspace/[PROJECT PATH] PATH]): the owed items restated with a 2-hour reply clock — setup screenshots · the AWT Productions Facebook Page link · Clips 72–76 (0/5) · Clips 77–81 (0/5) · Day-3 Clips 82–84 receipt/plan · the Friday daily status due 5:00 PM ET. **SENT.**
+- **Fri Nov 27, 08:40 AM** — Chase #6 (sent message ID 1a21d3e139ae2137; body ~/workspace/[PROJECT PATH] PATH] PATH] PATH]): the owed items restated with a 2-hour reply clock — setup screenshots · the AWT Productions Facebook Page link · Clips 72–76 (0/5) · Clips 77–81 (0/5) · Day-3 Clips 82–84 receipt/plan · the Friday daily status due 5:00 PM ET. **SENT.**
 - **Fri Nov 27, ~06:42 AM** — Chase #5 on thread 1a21c8b45cdf364b (company account): the same owed items chased by name. **SENT.**
 - **Fri Nov 27, 06:00 run** — Team 2 package: Friday todo list (5 items) + Liz's fresh directive (directive_team2_2026-11-27.txt) + Part 2 email. **SEND FAILED** — connector-write collision; the package file stands on disk; the owning send run's retry chain owns the cure.
 - **Of record** — Team 2 digest email. **SENT.**
@@ -53,7 +53,7 @@ THE RULES OF THE LOG:
 - **Of record** — Team 7 digest email. **SENT.**
 
 ## COLLEGE DEGREE LINE — all teams
-- **Prepared Nov 26–27** — The College Degree line team announcement email (~/workspace/[PROJECT PATH] PATH]): the new AWT Digital University line, its protocol, claims ledger, and seats. **SEND FAILED** — the approval card timed out and nothing was sent; re-sends exactly as written on Kenneth's word.
+- **Prepared Nov 26–27** — The College Degree line team announcement email (~/workspace/[PROJECT PATH] PATH] PATH] PATH]): the new AWT Digital University line, its protocol, claims ledger, and seats. **SEND FAILED** — the approval card timed out and nothing was sent; re-sends exactly as written on Kenneth's word.
 
 ## AUDIOBOOK TEAMS 1–5 — via Beacon's desk
 - **Fri Nov 27, ~09:02 AM** — Day 6 audiobook feed: eight books dealt (Ramanujan + Jenner · Rockefeller + Trebek · Gerald Ford + Verne · Rosalind Franklin + Plotinus); Team 5 received no new pair — the verified waiting shelf stands empty. **SENT** — the feed emails to Teams 1–5 stand sighted in the mailbox Fri Nov 27, 10:04–10:05 AM on the inbox read (the Team 5 copy is the feed email as Beacon composed it; the Day 6 deal gave Team 5 no new pair).

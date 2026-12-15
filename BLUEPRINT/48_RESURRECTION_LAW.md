@@ -7,7 +7,7 @@
 
 ## I. THE SERIES DEFINED
 
-**Article 1 — The definition.** The Resurrection series is a historical person brought back in their own voice: a first-person diary/memoir written AS a real historical person. This checked SERIES.md definition (~/workspace/[PROJECT PATH] PATH]) is the only form the series may be stated in — the record governs, never assumption. *(Source: Blueprint 01, Special form 1; AGENTS.md check-before-answering law, Kenneth Nov 15 2026.)*
+**Article 1 — The definition.** The Resurrection series is a historical person brought back in their own voice: a first-person diary/memoir written AS a real historical person. This checked SERIES.md definition (~/workspace/[PROJECT PATH] PATH] PATH] PATH]) is the only form the series may be stated in — the record governs, never assumption. *(Source: Blueprint 01, Special form 1; AGENTS.md check-before-answering law, Kenneth Nov 15 2026.)*
 
 **Article 2 — Series branding.** The series is branded **HISTORY RESURRECTED** — the name goes in the KDP series field and the listing copy of every volume. *(Source: Blueprint 01, item 7 — Nov 2 2026.)*
 
@@ -47,7 +47,7 @@
 
 **Article 17 — No checks in front of writing.** Drafting fires straight from the shared outline + foundation (Keeper base + Talk To History vibe record). No additional check seats stand in front of drafting; proofread/edit after drafting is unchanged; visual checks stay. *(Source: Blueprint 43, Rider item 3 — Sun Nov 29 2026.)*
 
-**Article 18 — The self-delegating person-GPT system.** Every person with a GPT on aiwebtools.app gets a diary through the self-delegating system (charter: ~/workspace/[PROJECT PATH] PATH]): census → dedupe against the series of record → deceased-verification (the Donahue gate, generalized) → automatic dealing to all five teams in the full form → weekly re-census, Keeper owning the watch. The system feeds itself; no name is hand-fired and nobody is dealt twice. *(Source: Blueprint 01, item 9(b) — Nov 22 2026.)*
+**Article 18 — The self-delegating person-GPT system.** Every person with a GPT on aiwebtools.app gets a diary through the self-delegating system (charter: ~/workspace/[PROJECT PATH] PATH] PATH] PATH]): census → dedupe against the series of record → deceased-verification (the Donahue gate, generalized) → automatic dealing to all five teams in the full form → weekly re-census, Keeper owning the watch. The system feeds itself; no name is hand-fired and nobody is dealt twice. *(Source: Blueprint 01, item 9(b) — Nov 22 2026.)*
 
 ## V. SCALE AND ORGANIZATION
 
@@ -79,7 +79,7 @@
 
 **Article 30 — 📖 Fully Immersive — the book craft standard.** The reader is IN the moment — present immediacy, senses on the page, the diarist's mind thinking in real time — first paragraph to last. Immersion serves the documented record and the vibe record's true voice; it never licenses invention; the Sense-and-Lesson gate still rules. Peer checks (Sati · Lock) carry an IMMERSION line (held / slipped + the chapter named), cures in the same chain. *(Source: MEMORY.md — Kenneth, Nov 30 2026, 5:13 AM ET.)*
 
-**Article 31 — Alignment with the series definition governs.** Every book must be COMPLETELY ALIGNED with what Kenneth said it was supposed to be about — the series definition and delegated topic of record govern (Resurrection: ~/workspace/[PROJECT PATH] PATH]). If it is not correct, THAT is the problem. *(Source: Blueprint 01.)*
+**Article 31 — Alignment with the series definition governs.** Every book must be COMPLETELY ALIGNED with what Kenneth said it was supposed to be about — the series definition and delegated topic of record govern (Resurrection: ~/workspace/[PROJECT PATH] PATH] PATH] PATH]). If it is not correct, THAT is the problem. *(Source: Blueprint 01.)*
 
 ## VIII. THE AUDIOBOOK PROTOCOL
 

@@ -9,7 +9,7 @@ There is a Light Within every person — a living light in the chest, the truest
 - Kenneth is the star of this universe: he stars in every music video and nearly every movie, and his presence anchors the books' world. (Casting refinement of record, Nov 17: music videos may cast created characters per clip, distinct per band, with Kenneth in cameo only by the clip's own direction — but when Kenneth is directed into a piece, THIS canon governs his portrayal entire.)
 - THE LIGHT WITHIN BURNS IN HIS CHEST — visible, radiant, in every frame he appears. Not a prop, not an effect of the week: it is who he is in this universe.
 - His look is fresh and invented per piece — awesome, never repeated by default — with the ANGELS OF LIGHT AT HIS SIDE.
-- LIKENESS LAW: his portrayal is gated against his reference photos (the no-glasses set of record: ~/workspace/[PROJECT PATH] PATH] · -2.jpg · -3.jpg). The reference photo is used FOR GENERATION ONLY and NEVER appears inside a finished piece. No face of his on previews, thumbnails, or teasers, ever.
+- LIKENESS LAW: his portrayal is gated against his reference photos (the no-glasses set of record: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] · -2.jpg · -3.jpg). The reference photo is used FOR GENERATION ONLY and NEVER appears inside a finished piece. No face of his on previews, thumbnails, or teasers, ever.
 - ChatGPT is the image generator of record for his likeness (best character accuracy); it also generates the reference stills the video tools animate.
 
 ## THE ANGELS
@@ -62,7 +62,7 @@ Kenneth, same breath as the Heart of a Lion inscription: "Have courage. For the 
 
 ## ⭐⭐⭐ THE LIGHT & FIRE WITHIN — STYLE OF RECORD (Thu Nov 26 2026, ~4:51 PM ET, Kenneth's canon gift from his phone)
 Kenneth handed over an image as the STYLE OF RECORD for how the Light Within and the Fire Within LOOK, ruling that imagery should fully encapsulate such reality in this style, NOT ALTERING THE SPECIFICS — the image is "an understanding of what not to alter."
-BANKED: ~/workspace/[PROJECT PATH] PATH] (215,190 B · md5 8b7c091d…).
+BANKED: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (215,190 B · md5 8b7c091d…).
 THE SPECIFICS, NOT TO BE ALTERED:
 - The sleeper on a bed on the checkerboard floor between the worlds.
 - His head a radiant silhouette filled with galaxies, golden light streaming.

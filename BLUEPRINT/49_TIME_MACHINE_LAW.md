@@ -8,7 +8,7 @@
 
 ## I. THE SERIES OF RECORD
 
-**Article 1 — A new family, not Resurrection.** The Time Machine series is a NEW family, NOT Resurrection, built on Kenneth's own GPTs (Father Time GPT · Native American History Time Machine · Black History Matters Time Machine), pulled from Drive Nov 10 2026 into ~/workspace/[PROJECT PATH] PATH] Version judge: Liz (Kenneth's standing rule). Owner desk: Chrono — Time Machine Series Agent. Master plan: ~/workspace/[PROJECT PATH] PATH] (Source: Blueprint 01, "THE TIME MACHINE SERIES," Kenneth's order, Nov 10 2026.)
+**Article 1 — A new family, not Resurrection.** The Time Machine series is a NEW family, NOT Resurrection, built on Kenneth's own GPTs (Father Time GPT · Native American History Time Machine · Black History Matters Time Machine), pulled from Drive Nov 10 2026 into ~/workspace/[PROJECT PATH] PATH] PATH] PATH] Version judge: Liz (Kenneth's standing rule). Owner desk: Chrono — Time Machine Series Agent. Master plan: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (Source: Blueprint 01, "THE TIME MACHINE SERIES," Kenneth's order, Nov 10 2026.)
 
 **Article 2 — Kenny, twelve, one boy across every book.** Kenny travels in every book — one boy, twelve years old, the same voice and character across the whole series. (Source: MEMORY.md, Current seating bullet, Nov 17 2026 — "Kenny one boy (twelve, same voice/character) across every book"; Team 2 briefing of record, Nov 17 2026 — "Kenny, 12.")
 

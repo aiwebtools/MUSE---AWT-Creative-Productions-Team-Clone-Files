@@ -62,7 +62,7 @@
 
 **Article 22 — Finish and final look.** After the final page, the complete book — cover + all written/illustrated pages — is compiled into a final PDF that fully matches the approved outline, polished and sale-ready. Under the Stellar Standard overlay: artistic, metaphoric, deep, zero drift; the finished PDF is reviewed page by page before delivery, and fixable imperfections are fixed without asking. *(Source: childrens_picture_book skill, process step 6 and standing overlays.)*
 
-**Article 23 — Files kept together.** Each book's files (outline, page images, PDF, STATUS.md) are kept together in its own folder under ~/workspace/[PROJECT PATH] PATH]<book-slug>/. *(Source: childrens_picture_book skill, standing overlays.)*
+**Article 23 — Files kept together.** Each book's files (outline, page images, PDF, STATUS.md) are kept together in its own folder under ~/workspace/[PROJECT PATH] PATH] PATH] PATH]<book-slug>/. *(Source: childrens_picture_book skill, standing overlays.)*
 
 ## VIII. PAIRINGS — THE TRIO FORM (SATI'S LINE)
 

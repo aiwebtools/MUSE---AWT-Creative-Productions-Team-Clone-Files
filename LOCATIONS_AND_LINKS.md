@@ -49,4 +49,4 @@
   https://www.youtube.com/channel/UCMOUghQJAuGlS0b57Z7o_KA
 
 ## HOW THIS INDEX STAYS TRUE
-Every new shared folder or file of record is added here with its FULL URL written out, the same turn it is created (the share-on-creation law), and this file re-uploads to both Drive homes above in the same motion (the Mirror Law). Local master: ~/workspace/[PROJECT PATH] PATH] PATH] MUSE clone documentation/LOCATIONS_AND_LINKS.md
+Every new shared folder or file of record is added here with its FULL URL written out, the same turn it is created (the share-on-creation law), and this file re-uploads to both Drive homes above in the same motion (the Mirror Law). Local master: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] MUSE clone documentation/LOCATIONS_AND_LINKS.md

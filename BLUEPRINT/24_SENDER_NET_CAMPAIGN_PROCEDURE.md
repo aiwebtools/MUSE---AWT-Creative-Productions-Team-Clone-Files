@@ -1,6 +1,6 @@
 # 24 — Sender.net Campaign Procedure (Branford River Spa)
 
-Kenneth's direct orders, Wed Nov 18, 2026: the Branford River Spa email line runs as a systematic procedure — everybody organized, everybody knowing what to do, how we do it, and how we communicate. This file is that procedure. The lane's records of record are ~/workspace/[PROJECT PATH] PATH] (roster + standing terms), BFCM_RUN_BOARD.md (the run), and SENDER_CAMPAIGNS_DRAFTS_2026-11-18.md (the copy).
+Kenneth's direct orders, Wed Nov 18, 2026: the Branford River Spa email line runs as a systematic procedure — everybody organized, everybody knowing what to do, how we do it, and how we communicate. This file is that procedure. The lane's records of record are ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (roster + standing terms), BFCM_RUN_BOARD.md (the run), and SENDER_CAMPAIGNS_DRAFTS_2026-11-18.md (the copy).
 
 ## THE TEAM
 

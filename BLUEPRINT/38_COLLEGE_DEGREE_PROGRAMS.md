@@ -1,7 +1,7 @@
 # 38 — COLLEGE DEGREE PROGRAMS (rolling blueprint — FULL PROTOCOL)
 APPLIES TO: HOUSE-WIDE
 
-Kenneth's commission, Thu Nov 26 2026 (~10:38 PM ET, refined ~11:57 PM ET). This file is the FULL AND COMPLETE protocol for the College Degree line — how a degree is made and how we work — and the rolling blueprint: the standing method plus every lesson the line learns, appended as it runs. The working protocol of record rides with it: ~/workspace/[PROJECT PATH] PATH] PATH] The staff manuscript for the line (every AWT seat's copy of how we work) is ~/workspace/[PROJECT PATH] PATH] PATH]
+Kenneth's commission, Thu Nov 26 2026 (~10:38 PM ET, refined ~11:57 PM ET). This file is the FULL AND COMPLETE protocol for the College Degree line — how a degree is made and how we work — and the rolling blueprint: the standing method plus every lesson the line learns, appended as it runs. The working protocol of record rides with it: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] The staff manuscript for the line (every AWT seat's copy of how we work) is ~/workspace/[PROJECT PATH] PATH] PATH] PATH]
 
 ## THE LINE IN ONE PARAGRAPH
 AWT Productions generates complete college degree programs with the College Degree GPT — every course of a degree fully taught, compiled into one professional, branded course book (DOCX + PDF) with a cover, images and diagrams, and a spoof degree certificate as the final page. Degrees are FREE downloads on the College Degree GPT app site, banked in Drive under COLLEGE DEGREE CLASSES, and packeted for KDP priced for profit. Degrees are produced continually, by every team, until all degrees in existence are covered. This is the College Degree Securement Procedure — backing up knowledge.
@@ -11,9 +11,9 @@ AWT Productions generates complete college degree programs with the College Degr
 - College Degree GPT (Perplexity): https://www.perplexity.ai/projects/college-degree-gpt-HbW_VTRiQNiPBtUqbSPe4g
 - College Professor GPT: https://chatgpt.com/g/g-68c049b652f8819195c722dbd4971797-college-professor-gpt
 - Lovable project (the app): (link withheld in the public edition)
-- Lovable build prompt of record: ~/workspace/[PROJECT PATH] PATH] PATH]
-- The GPT's own operational instructions ("COLLEGE DEGREE GPT Operational Instructions FINAL LATEST") govern its form; a copy is banked at ~/workspace/[PROJECT PATH] PATH] PATH]
-- Toolbox register: Blueprint 04 · Clone Master "THE AWT CORE TOOLBOX" · ~/workspace/[PROJECT PATH] PATH] PATH] (DIRECTORY.csv 577 entries · the site's 5,437-tool CSV).
+- Lovable build prompt of record: ~/workspace/[PROJECT PATH] PATH] PATH] PATH]
+- The GPT's own operational instructions ("COLLEGE DEGREE GPT Operational Instructions FINAL LATEST") govern its form; a copy is banked at ~/workspace/[PROJECT PATH] PATH] PATH] PATH]
+- Toolbox register: Blueprint 04 · Clone Master "THE AWT CORE TOOLBOX" · ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (DIRECTORY.csv 577 entries · the site's 5,437-tool CSV).
 
 ## THE PRODUCT, PER DEGREE
 One compiled file per degree containing the ENTIRE program, taught in full:
@@ -25,10 +25,10 @@ One compiled file per degree containing the ENTIRE program, taught in full:
 Compile target: the full program in one file — the 1000+ page class of document across a whole degree is Kenneth's form; a degree banks at whatever true page count its full teaching produces (of record: Business Administration 204 pp · Psychology 403 pp).
 
 ## THE METHOD — HOW A DEGREE IS MADE, STEP BY STEP
-1. **Claim first.** Read ~/workspace/[PROJECT PATH] PATH] PATH] claim the degree BEFORE starting by adding the claim row (degree · institution picked · agent/team · date started). No duplicates, ever; all seats coordinate through the ledger. A claimed degree is owned until it banks or is released back to the ledger with a note.
+1. **Claim first.** Read ~/workspace/[PROJECT PATH] PATH] PATH] PATH] claim the degree BEFORE starting by adding the claim row (degree · institution picked · agent/team · date started). No duplicates, ever; all seats coordinate through the ledger. A claimed degree is owned until it banks or is released back to the ledger with a note.
 2. **Top three schools.** Research the top three institutions in existence for the degree; pick the most fleshed-out published program of the three. Record the three and the pick in the degree's STATUS.md.
 3. **Emulate the institution.** The book mirrors that school's curriculum structure, course sequence, and teaching methods; the teaching voice sounds like a professor from that school (its pedagogy, its signature methods — e.g. case-method where the school teaches by cases).
-4. **Teach every course in full, course by course.** Each course is written as its own section file in the degree's local folder (~/workspace/[PROJECT PATH] PATH] PATH]]/sections/), with its diagrams generated as assets in the same folder. The degree's STATUS.md tracks courses taught vs. the curriculum map, 1:1, updated the act each course lands — never from memory at compile time.
+4. **Teach every course in full, course by course.** Each course is written as its own section file in the degree's local folder (~/workspace/[PROJECT PATH] PATH] PATH] PATH]]/sections/), with its diagrams generated as assets in the same folder. The degree's STATUS.md tracks courses taught vs. the curriculum map, 1:1, updated the act each course lands — never from memory at compile time.
 5. **Brand it.** College Degree GPT + aiwebtools.app + Eye of Providence logo: on the cover, in the running headers and footers, and on the certificate. (The Eye logo asset is generated in-folder, e.g. make_eye_logo.py in the Business Administration folder.)
 6. **Compile.** The build compiles the sections in curriculum order into the single DOCX, then renders the PDF (of record: python-docx → DOCX · LibreOffice headless → PDF · the certificate section compiles LAST, always). The compile of record is written into STATUS.md: both files' byte sizes, page count, and md5s.
 7. **Close the degree.** Final page = the spoof degree certificate (plainly a spoof). The degree is finished only when every QA gate below passes.
@@ -62,7 +62,7 @@ Team 1 (Liz): Computer Science · Team 2 (Georgia): Nursing & Health Sciences ·
 ## HOW WE WORK — THE LINE'S DAILY MACHINERY (Kenneth's standing order, Mon Dec 7 2026)
 - The line runs non-stop, day to day, on the same footing as books and music videos. Operations continue forever forward; the standard is faster and more effective every cycle.
 - **The 3-hour feed** (cron college-degree-feed-3h): sweeps the ledger + every degree folder's STATUS.md; deals each degree seat a live item + a staged next; any seat found dry is assigned in the same run and named; reports to the main chat in three lines.
-- **The daily degree report** (cron college-degree-daily-report, ~6:30 PM ET): the line's day — banked (full titles, page counts, md5s), in production by team with course counts, claims entered, next claims staged, Kenneth's-hand items named once — appended to ~/workspace/[PROJECT PATH] PATH] PATH] and reported for the 7 PM breakdown.
+- **The daily degree report** (cron college-degree-daily-report, ~6:30 PM ET): the line's day — banked (full titles, page counts, md5s), in production by team with course counts, claims entered, next claims staged, Kenneth's-hand items named once — appended to ~/workspace/[PROJECT PATH] PATH] PATH] PATH] and reported for the 7 PM breakdown.
 - **The daily app addition** (standing job, 10:34 AM ET): open the Lovable College Degree GPT project, add the newest banked degree to the downloadable lineup, publish, verify the degree appears live with a working download. If no new degree is banked — or the hand cures above still stand — say so plainly in the run report; never add a partial degree.
 - **The ledger is the line's memory.** Every degree tasked lives in DEGREE_CLAIMS.md with its team, institution, and state until it banks. Nothing tasked is carried in anyone's head (the house checklist law Kenneth ordered the same hour — every task on a list, with an owner and a clock, closed only by evidence).
 - **Pacing:** degree generation runs course-by-course on disk with STATUS.md checkpoints before every compile (the token-economy + checkpoint laws); heavy compiles run one at a time under the house pacing law.

@@ -20,7 +20,7 @@ Instituted: Sun Nov 29, 2026, ~1:14–1:20 PM ET, by Master Kenneth's direct ord
 Outline first · drafting · proofread/edit pass after drafting · the gate chains intact (chapter books: Lock → Seraph → Liz Final Check · audiobooks: the strict protocol · comics: their chain) · Global READY scan · Kenneth's click row. Speed comes from concurrency and the double deck, never from a skipped gate.
 
 ## Operating map
-~/workspace/[PROJECT PATH] PATH] — the live structure: groups, captains, live decks, staged decks, census, pairing queues, packaging flow, open routes. Updated as the decks turn.
+~/workspace/[PROJECT PATH] PATH] PATH] PATH] — the live structure: groups, captains, live decks, staged decks, census, pairing queues, packaging flow, open routes. Updated as the decks turn.
 
 ## RIDER — THE TRIO FORM, THE SIXTY, AND THE THIRTY-MINUTE CHAPTER STANDARD (Sun Nov 29 2026, ~3:34–3:38 PM ET; Kenneth's rulings on the live call, after this file's first inscription)
 1. **THE TRIO FORM IS CONFIRMED AS LAW:** every title is worked by a trio of three authors at the same time from the same single outline — chapter book · picture book · comic book, the same story in three forms, generated together. Every series book therefore carries THREE pairings: the paired picture book (Sati's line), the paired storytime audiobook MP4 (Vox's division), and the paired comic book (Gutter's team). Section 4 above is read with this rider: the comic pairing rides beside the two pairings named there.

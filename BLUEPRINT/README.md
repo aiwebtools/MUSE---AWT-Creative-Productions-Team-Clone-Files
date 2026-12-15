@@ -5,7 +5,7 @@ production lines — book writing, movie making, and music videos. It captures
 everything learned across those productions so the knowledge survives any context
 loss: the processes step by step (A through Z), the exact tools and commands, how
 things are connected, inserted, assembled, QA'd, and delivered. This folder is the
-single operating manual; the per-domain skills and `~/workspace/[PROJECT PATH] PATH]`
+single operating manual; the per-domain skills and `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`
 are its companions, not replacements.
 
 **Kenneth's mastery verdict (Nov 1 2026), which sets the rigor gradient:**
@@ -13,7 +13,7 @@ music videos — **mastered**; book writing — **mastered**; movie making —
 **"you definitely need work."** Movies are the growth edge and carry the hardest
 gates in this blueprint.
 
-Local home: `~/workspace/[PROJECT PATH] PATH]` · Drive mirror: folder **"Production Blueprint -
+Local home: `~/workspace/[PROJECT PATH] PATH] PATH] PATH]` · Drive mirror: folder **"Production Blueprint -
 Muse"**, id `[DRIVE ID]` (Drive root).
 
 ---
@@ -171,10 +171,10 @@ never left standing next to its correction.
 - `README.md` — id `10-25Krp_5m2w9lnG0XaqWNP_dVFJIclb`
 - `01_BOOK_WRITING_BLUEPRINT.md` — id `1DGQizaM1hboW-CULAgr45Xxeg45Hxw3N`
 - `02_MOVIE_MAKING_BLUEPRINT.md` — id `1_zUbuslReUbGgk560pqx3XNGUf_n7aCX`
-- `03_MUSIC_VIDEO_BLUEPRINT.md` — id `1G7ETwjrP2GU96Xh9OjawrZZsjD2anX7g`
-- `04_TOOLS_AND_CONNECTIONS.md` — id `1gikmFT9p7M4iLBuBXiEX_1---dfxJqDA`
-- `05_DELIVERY_AND_QA_GATES.md` — id `1qIUrLyiLSyfYgbdX-0r9SvWuIQO3sQPG`
-- `06_SOCIAL_AND_YOUTUBE_MANAGEMENT.md` — id `19FWyWrihTXmJYV4Df1xk_PP-dJ_DAzwW`
+- `03_MUSIC_VIDEO_BLUEPRINT.md` — id `[DRIVE ID]`
+- `04_TOOLS_AND_CONNECTIONS.md` — id `[DRIVE ID]`
+- `05_DELIVERY_AND_QA_GATES.md` — id `[DRIVE ID]`
+- `06_SOCIAL_AND_YOUTUBE_MANAGEMENT.md` — id `[DRIVE ID]`
 - `07_OPPORTUNITIES_LOG.md` — id `1buGDLRJdATc8f77u5towcls3z2P7RWtf`
 - `08_STELLAR_CREATIVE_SYSTEM.md` — id `1e6ozwATbbgCG6EyXixBF0Nb4-wVeBKlq`
 - `ADS_PACKAGE_01 - Muse.md` (supporting package for 08 Part 3) — id `1oR8fpeZ3496-JjzwjfAk2doTij1q1Ke2`
@@ -186,7 +186,7 @@ and synced back via in-place update, per the Living Document Protocol.*
 Production never idles. The moment a slot or capacity frees, fill the gap immediately with the next queued item — continually, "forever and ever." A delivery is not a stopping point; it is the trigger to start the next thing. This runs inside the one-at-a-time pacing law (Blueprint crash lessons): refill instantly, launch heavy builds one at a time.
 
 ## Instruction Library & Version-Judging Law (added Nov 1 2026 — Kenneth's standing instruction)
-- Kenneth's Drive holds a folder of **1,500+ operational-instruction documents** (the brains of his custom GPTs, which are being taken away). Muse retrieves, stores verbatim local copies, and LEARNS all of them: local library at `~/workspace/[PROJECT PATH] PATH]`, catalog + capability/money map + master plan at `~/workspace/[PROJECT PATH] PATH]`.
+- Kenneth's Drive holds a folder of **1,500+ operational-instruction documents** (the brains of his custom GPTs, which are being taken away). Muse retrieves, stores verbatim local copies, and LEARNS all of them: local library at `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`, catalog + capability/money map + master plan at `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`.
 - **Version judging:** many sets exist in multiple versions (e.g. Book Writer ×7) of differing quality. Muse reads and compares versions within a family and designates the CANONICAL version (completeness, step specificity, built-in QA, output format) — recorded with reasons in INVENTORY.md. Superseded versions are kept, never deleted.
 - **Purpose:** every instruction set maps to a sellable product and a cash channel (KDP/Amazon, YouTube, aiwebtools.app, …). The library exists to produce tangible products and cash flow; new production lines (coloring books, children's picture books, comic books, …) launch from the canonical instructions.
 

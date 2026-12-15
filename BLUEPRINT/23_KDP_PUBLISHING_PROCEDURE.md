@@ -20,7 +20,7 @@ Nothing half-done. For every title, on every format:
 - Pricing is checked correct **for profit** on every format.
 - **AI disclosure, in Kenneth's words:** original content; AI used minimally, just for some editing — when the question comes, write **ChatGPT** one time, minimal editing, and the same for images.
 
-**State of the catalog at this file's writing (Nov 18, 2026, from Keymaker's inventory of record, ~/workspace/[PROJECT PATH] PATH]):** 3 titles already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item named. Global's certification governs what carries the star: Class A (29) certified now, Class B (13 cover-cure chapter books) on conform + re-scan.
+**State of the catalog at this file's writing (Nov 18, 2026, from Keymaker's inventory of record, ~/workspace/[PROJECT PATH] PATH] PATH] PATH]):** 3 titles already live · 83 ⭐ COMPLETED ready for sale · 37 not ready, each with its missing item named. Global's certification governs what carries the star: Class A (29) certified now, Class B (13 cover-cure chapter books) on conform + re-scan.
 
 ## STEP 1 — THE PACKET (production side)
 
@@ -31,7 +31,7 @@ A finished book becomes a KDP packet before it is a listing. The packet stands i
 - "[Title] — FRONT COVER" and "[Title] — BACK COVER" images, each in BOTH JPEG and PNG.
 - The folder titled "⭐ [Title] — COMPLETED — READY FOR SALE (KDP) — [date]".
 - **The click test governs:** Kenneth opens the folder cold and knows what to click and what to paste.
-- Local packet folders (~/workspace/[PROJECT PATH] PATH]<slug>/) are the production record and keep their working names; the click-test form governs the Drive homes.
+- Local packet folders (~/workspace/[PROJECT PATH] PATH] PATH] PATH]<slug>/) are the production record and keep their working names; the click-test form governs the Drive homes.
 
 ## STEP 2 — THE COVER PROOF GATE (Parcel, inside Global's READY scan)
 
@@ -113,7 +113,7 @@ Submission is not the finish. Ledger monitors **daily**, per title × format:
 ---
 
 ## AMENDMENT (Thu Nov 19 2026, Kenneth's order via Liz) — THE KDP REQUIREMENTS CHECKLIST, FOLDED ENTIRE
-Source of record: ~/workspace/[PROJECT PATH] PATH] (4,998 B · md5 55371c80189bbd16da5aa38405a079f8). The checklist below is the readiness standard for every KDP title: no title starts unless every item is present.
+Source of record: ~/workspace/[PROJECT PATH] PATH] PATH] PATH] (4,998 B · md5 55371c80189bbd16da5aa38405a079f8). The checklist below is the readiness standard for every KDP title: no title starts unless every item is present.
 
 # KDP REQUIREMENTS — EVERYTHING A TITLE MUST HAVE READY BEFORE ANYONE TOUCHES KDP
 Built Wed Nov 18, 2026, from the live full-push — every item below is a lesson paid for today. A title that arrives without any item is NOT READY and does not get started. (Liz, Lead Agent — for all teams + the KDP desk.)
@@ -184,7 +184,7 @@ No certification fire, submission, or report asserts a verdict that is not ENTER
 ---
 
 ## NOV 24 2026 — THE RUNNING LIST STANDARD (Kenneth's direct order, live call ~9:03 AM ET)
-One running Google Doc — "KDP — LIVE · READY · STILL TO GO UP — Running List" (Drive document 1lwUBzlxnV2PCEUMmpHgs-HDLnby8kO6ZEM9TXWRSXyU, shared with all teams as editors the day it was created) — is the publishing list of record for BOOKS and AUDIOBOOKS alike:
+One running Google Doc — "KDP — LIVE · READY · STILL TO GO UP — Running List" (Drive document [DRIVE ID], shared with all teams as editors the day it was created) — is the publishing list of record for BOOKS and AUDIOBOOKS alike:
 - A title that gets POSTED on KDP comes OFF the "still to go up" list and onto the LIVE section the same day it posts.
 - A title that becomes READY for KDP goes ON the "still to go up" list the same day it is ready.
 - No title sits ready and unlisted; no title sits posted and still listed as owed. Every team works from this doc and keeps its own entries current.

@@ -36,7 +36,7 @@ This law rides with Token Economy Round 6: roll-calls are delta-only, one messag
 - KDP DRAFTS & LISTING — DAILY 4:30 PM ET (Keymaker + Set A/Set B teams), one hour before the hard count. Drafts completed by title+format; ready packets with no draft started named with owner; converts to the publish roll-call when the weekly limit lifts. Job: quota-reminders-kdp-drafts-daily.
 
 ## THE KEEPER
-CADENCE — Quota Reminder Keeper Agent (seated Nov 19, 2026; instructions ~/workspace/[PROJECT PATH] PATH]) owns this system's liveness: verifies every job fires, chases every roll-call, verifies every two-fire escalation reaches Liz, files the daily cadence line by the 5:30 PM hard count, and proposes timer corrections on evidence (timers change only on Liz's ruling).
+CADENCE — Quota Reminder Keeper Agent (seated Nov 19, 2026; instructions ~/workspace/[PROJECT PATH] PATH] PATH] PATH]) owns this system's liveness: verifies every job fires, chases every roll-call, verifies every two-fire escalation reaches Liz, files the daily cadence line by the 5:30 PM hard count, and proposes timer corrections on evidence (timers change only on Liz's ruling).
 
 ## ADDENDUM 2 — the fine-tune pass (Kenneth: "more," same night)
 - PROOFREADING & EDITING — every 6 HOURS (Laurel + Vellum · Lock · source desks). Production ~4 hours per full pass. A draft sitting in edit is a named state at every fire; source-desk FIXes carry an age in hours. Job: quota-reminders-proofread-edit-6h.

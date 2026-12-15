@@ -94,7 +94,7 @@ music video / tiny movie with a door at the end (the call to action).
 
 ### 3.1 Step-by-step — video ad (follow in order, check off in STATUS.md)
 1. **Open this chapter + 05.** Create project folder:
-   `~/workspace/[PROJECT PATH] PATH]<slug>/` with `STATUS.md` (state, brand, format, duration,
+   `~/workspace/[PROJECT PATH] PATH] PATH] PATH]<slug>/` with `STATUS.md` (state, brand, format, duration,
    concept, metaphor, next step — token economy rule).
 2. **Pick the ONE job of the ad** (pick exactly one):
    - AIWebTools: "5,400+ tools, one door" (discovery) / a flagship GPT (Book Writer, Movie Script Writer) / free-and-open ethos.
@@ -157,7 +157,7 @@ music video / tiny movie with a door at the end (the call to action).
 5. Deliver: chat + Drive + caption package.
 
 ### 3.3 Ad concepts — WORKED EXAMPLES (Kenneth approved the direction Nov 1 2026)
-Full package saved at `~/workspace/[PROJECT PATH] PATH]`. The three seeds:
+Full package saved at `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`. The three seeds:
 - **AD-01 "The Door of Tools" (AIWebTools, 30s, music-driven):** a chessboard
   stretches to the horizon; every square is a glowing door. A figure of light
   opens one — inside it, a book writes itself. Metaphor: every tool is a door
@@ -302,7 +302,7 @@ lesson, append it here.
 - **Generation (video/image):** Muse built-in tools, in chat. Cap: max 6
   successful video generations per agent run — plan batches ≤6. Rolling
   24h pool shared across all work — guard it, pace it.
-- **Transcription:** faster-whisper, `~/workspace/[PROJECT PATH] PATH]`;
+- **Transcription:** faster-whisper, `~/workspace/[PROJECT PATH] PATH] PATH] PATH]`;
   small model + windowed slices under load; medium for gates when free.
 - **Edit/QA:** ffmpeg/ffprobe pattern library in 04 (mute, probe, contact
   sheets, bug pass with `-loop 1 -t <dur>` + `-shortest`, freezedetect,
