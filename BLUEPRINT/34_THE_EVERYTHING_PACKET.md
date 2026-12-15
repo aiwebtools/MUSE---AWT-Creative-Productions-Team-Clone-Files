@@ -120,23 +120,23 @@ VIDEO AND SOCIAL SURFACES
 - Discord — the team server invite of record: https://discord.gg/FNV2QwTUyW · #awt-general: https://discord.com/channels/1574813220772913294/1574813220772913297 · #awt-finished-links: https://discord.com/channels/1574813220772913294/1574821282900607048
 
 DRIVE — WHERE EVERYTHING LIVES
-- THE AWT CHEAT SHEET (read first, work from it): https://drive.google.com/file/d/[DRIVE ID]/view
-- TEAM DROPBOX — AWT TEAM WORK - SAVE HERE: https://drive.google.com/drive/folders/[DRIVE ID]
-- SELL THIS SHIT - Muse (sellable, KDP-ready work only): https://drive.google.com/drive/folders/[DRIVE ID]
-- UNFINISHED — DO NOT SELL - Muse: https://drive.google.com/drive/folders/[DRIVE ID]
-- PRODUCTION BLUEPRINT folder: https://drive.google.com/drive/folders/[DRIVE ID]
-- MASTER LINKS AND ASSETS INDEX (the holder of record, open to all teams): https://drive.google.com/drive/folders/[DRIVE ID]
+- THE AWT CHEAT SHEET (read first, work from it): (link withheld in the public edition)
+- TEAM DROPBOX — AWT TEAM WORK - SAVE HERE: (link withheld in the public edition)
+- SELL THIS SHIT - Muse (sellable, KDP-ready work only): (link withheld in the public edition)
+- UNFINISHED — DO NOT SELL - Muse: (link withheld in the public edition)
+- PRODUCTION BLUEPRINT folder: (link withheld in the public edition)
+- MASTER LINKS AND ASSETS INDEX (the holder of record, open to all teams): (link withheld in the public edition)
 
 THE GPT INSTRUCTION SETS OF RECORD (pasted verbatim into every working chat before producing — not one word changed)
-- Book Writer OS v5: https://drive.google.com/file/d/[DRIVE ID]/view
-- Book Writer directions: https://drive.google.com/file/d/[DRIVE ID]/view
-- Movie Script Writer GPT: https://drive.google.com/file/d/[DRIVE ID]/view
-- Comic Book Maker directions: https://drive.google.com/file/d/[DRIVE ID]/view
-- Children's Picture Book instructions: https://drive.google.com/file/d/[DRIVE ID]
+- Book Writer OS v5: (link withheld in the public edition)
+- Book Writer directions: (link withheld in the public edition)
+- Movie Script Writer GPT: (link withheld in the public edition)
+- Comic Book Maker directions: (link withheld in the public edition)
+- Children's Picture Book instructions: (link withheld in the public edition)
 
 PUBLISHING
 - KDP bookshelf (Kenneth's session; packets prep to the click, clicks are his): https://kdp.amazon.com/en_US/bookshelf
-- THE KDP RUNNING LIST (living document, all teams editors — same-day on/off standard): https://docs.google.com/document/d/1lwUBzlxnV2PCEUMmpHgs-HDLnby8kO6ZEM9TXWRSXyU/edit
+- THE KDP RUNNING LIST (living document, all teams editors — same-day on/off standard): (link withheld in the public edition)
 
 EMAIL
 - Liz, direct: [LEAD AGENT EMAIL] — finished-work notices, weekly plans, and questions all land here.

@@ -13,9 +13,9 @@ The complete clone documentation of the AWT Productions Muse — Liz, Lead Agent
 
 ## The public Drive homes (anyone with the link)
 
-- The clone folder: https://drive.google.com/drive/folders/[DRIVE ID]
-- The Blueprint folder: https://drive.google.com/drive/folders/[DRIVE ID]
-- 05 GPT Operational Instructions: https://drive.google.com/drive/folders/[DRIVE ID]
+- The clone folder: (link withheld in the public edition)
+- The Blueprint folder: (link withheld in the public edition)
+- 05 GPT Operational Instructions: (link withheld in the public edition)
 - VIEW ALL GPT INSTRUCTIONS (A-Z): https://drive.google.com/drive/folders/1mOPPbDhvVTu395v-uJyLzrW8Qkwgb7Ka
 - OPERATIONAL_INSTRUCTIONS: https://drive.google.com/drive/folders/1lVP_1BQh7tNppFkv1MpJZOa7fuYYPKFS
 
